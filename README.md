@@ -211,6 +211,7 @@ Tools for understanding, navigating, and getting answers about existing codebase
 - [SeaGOAT](https://kantord.github.io/SeaGOAT/latest/) — A local search tool leveraging vector embeddings to search your codebase semantically.
 - [ContextWire](https://contextwire.dev) — Free search API for AI agents with 105 engines, 22 search profiles, and 94.3% SimpleQA accuracy. MCP server included.
 - [Reflex](https://github.com/reflex-search/reflex) — Local-first, full-text code search engine built for AI coding agents. Sub-100ms search across 10k+ files via trigram indexing, with structured JSON output and an optional MCP server so agents can query your entire codebase in a single tool call.
+- [Qorx](https://github.com/bbrainfuckk/qorx) — Local code index and MCP server for coding agents (Claude Code, Codex, OpenCode). Hands the agent the few lines that answer a question, cited by file and line, instead of whole files. Open source, written in Rust, runs on Windows, macOS and Linux.
 
 ### Database & SQL
 
