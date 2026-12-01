@@ -309,6 +309,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [CodeFlash AI](https://www.codeflash.ai/) — A CLI and CI tool for optimizing Python code using AI.
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
+- [ProcessControl](https://processcontrol.dev) — AI QA for pull requests: an agent builds the app at the PR's commit, tests the claims in its description, and posts a GitHub check linked to evidence such as screenshots and a screen recording. No test code to write.
 
 ---
 
