@@ -233,6 +233,8 @@ Web utilities for quick code generation, language translation, and regex creatio
 - [CronAI](https://cronai-nu.vercel.app/) — Converts plain English schedule descriptions into correct cron expressions using AI.
 - [RegexAI](https://regexai-six.vercel.app/) — Generates working regular expressions from plain English descriptions with explanations. Supports multiple regex flavors.
 
+- [AI CLI Error Lookup](https://ai-error-code-lookup.pages.dev/) — Free MIT open-source web utility for diagnosing OpenAI Codex CLI, Google Antigravity IDE, and ChatGPT error codes with copyable terminal fixes and daily plan cost comparisons.
+
 ---
 
 ## Desktop & Mobile Applications
