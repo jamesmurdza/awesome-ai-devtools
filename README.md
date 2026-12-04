@@ -232,7 +232,8 @@ Web utilities for quick code generation, language translation, and regex creatio
 - [JSONFix](https://jsonfix-lake.vercel.app/) — AI-powered JSON repair tool that instantly fixes malformed JSON with missing quotes, trailing commas, and syntax errors.
 - [CronAI](https://cronai-nu.vercel.app/) — Converts plain English schedule descriptions into correct cron expressions using AI.
 - [RegexAI](https://regexai-six.vercel.app/) — Generates working regular expressions from plain English descriptions with explanations. Supports multiple regex flavors.
-
+- [500Toolbox](https://www.500toolbox.com/) - Free web utilities for developers, including AI tools and an MCP server (@500toolbox/mcp) for coding agents. No signup.
+- 
 ---
 
 ## Desktop & Mobile Applications
