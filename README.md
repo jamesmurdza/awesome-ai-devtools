@@ -117,6 +117,7 @@ Autonomous CLI agents that generate code, execute shell commands, and manage mul
 - [Blueprint](https://github.com/JuliusBrussee/blueprint) — A Claude Code plugin that turns natural language into blueprints, blueprints into parallel build plans, and build plans into working software with automated iteration, validation, and cross-model peer review.
 - [cmux](https://github.com/manaflow-ai/cmux) — A Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Features notification rings, in-app browser, SSH support, and Claude Code Teams integration.
 - [pi](https://pi.dev/) — Minimal, extensible terminal coding agent. TypeScript extensions, skills, prompt templates, and themes — all shareable as npm packages. Supports multiple LLM providers with a unified API.
+- [nib](https://github.com/getnib/nib) — Minimal single-file Rust terminal coding agent (1,049 core LOC, 3 crates, 2.26 MB, MIT): one `bash` tool, live model-editable `transcript.json`, cost meter, and self-modifying `.nib/bin/` multi-agent scripts for Anthropic, OpenAI, and local Ollama/vLLM models.
 
 ### CLI Utilities
 
