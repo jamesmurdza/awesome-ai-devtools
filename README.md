@@ -232,6 +232,7 @@ Web utilities for quick code generation, language translation, and regex creatio
 - [JSONFix](https://jsonfix-lake.vercel.app/) — AI-powered JSON repair tool that instantly fixes malformed JSON with missing quotes, trailing commas, and syntax errors.
 - [CronAI](https://cronai-nu.vercel.app/) — Converts plain English schedule descriptions into correct cron expressions using AI.
 - [RegexAI](https://regexai-six.vercel.app/) — Generates working regular expressions from plain English descriptions with explanations. Supports multiple regex flavors.
+- [OLEG x402 Audit Tools](https://x402.fored.id/) — Remote MCP server (`https://x402.fored.id/mcp`) and 43 x402 Base USDC pay-per-call verification APIs for DNS/TLS, HTTP security headers, X.509 certificates, OpenAPI linting, RDAP, email auth, and npm/PyPI/GitHub supply-chain audits (plus 24h human-verified technical audits at [fored.id/audit](https://fored.id/audit)).
 
 ---
 
