@@ -148,6 +148,7 @@ Platforms that scaffold and deploy full-stack applications from natural language
 
 - [Bolt.new](https://bolt.new) — AI-powered web development agent that allows you to prompt, run, edit, and deploy full-stack applications directly in the browser using WebContainers. Supports npm packages, Node.js servers, and third-party APIs.
 - [Lovable](https://lovable.dev/) — AI-powered full-stack app development platform that converts natural language descriptions or designs into fully functional applications with built-in deployment and GitHub integration.
+- [Founden](https://founden.ai/) - AI company and full-stack app builder that scaffolds and hosts the marketing site, customer app with auth, Stripe billing, custom domain email, and admin back office in one codebase, plus a scheduled autonomous improvement loop, Mac desktop app, and remote MCP server.
 - [Backgrounder.dev](https://backgrounder.dev/) — Free interface for AI coding agents (Claude Code, Codex, Gemini, Goose, Pi) running as isolated background processes. Supports switching between agents, branching chats, conflict resolution and scheduled runs.
 - [Co.dev](https://www.co.dev/) — AI-powered app development platform that helps build and deploy full-stack applications.
 - [Capacity](https://capacity.so) — AI-powered full-stack web app development that turns prompts in natural language into fully functional web applications.
