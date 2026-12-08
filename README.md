@@ -91,6 +91,7 @@ Plugins that add AI-powered completion, chat, and refactoring to existing code e
 - [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) — VS Code extension that bridges mobile devices to Google's Antigravity IDE. Mirror active AI chat sessions on your phone, send messages, upload files, stop AI generation, and automate workflows via a local HTTP API or 9 MCP tools. Listed in the official MCP Registry.
 - [Shadcn Space MCP](https://shadcnspace.com/mcp) — Connect Cursor, Claude Code, Antigravity, VS Code, and other AI tools to the Shadcn Space component registry.
 - [Blueprint](https://marketplace.visualstudio.com/items?itemName=Imbue.imbue-blueprint) — Open-source planning copilot for coding agents. Asks multiple-choice questions about your task, then generates a markdown plan any coding agent can execute. Extensions for VS Code, Cursor, and Windsurf.
+- [Mint Modeler MCP](https://mcp.mint.gg/) — Remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`, 58 tools, OAuth 2.1) connecting Claude Code, Cursor, Codex, and Antigravity to ~5,470 free CC0 3D models (GLB) and custom AI 3D model generation, paired with MIT-licensed [Three.js agent skills](https://github.com/mintdotgg/mint-threejs-skills).
 
 ---
 
