@@ -54,6 +54,7 @@ Full development environments with AI for code generation, chat, and debugging:
 - [GitWit](https://gitwit.dev/) — Web-based editor for building ReactJS applications with AI.
 - [OneCompiler](https://onecompiler.com/) — A free AI Powered online compiler supporting over 70 languages, including Java, Python, MySQL, C++, and HTML, for writing, running, and sharing code.
 - [BuilderStudio](https://builderstudio.dev) - Native macOS agentic coding workspace from WunderCorp for secure local/cloud AI development, reusable Skills and Pathways, MCP integrations, Hermes-powered container-only execution, Agentic Swarms for parallel specialized agents, app previews, terminal workflows, packaging/deployment, and flexible routing across 380+ AI models.
+- [AGENTCode IDE](https://agentcode.win) — An agent-friendly desktop IDE (Windows, Linux) for open-source agents and for ChatGPT, Claude, Gemini, DeepSeek and Mistral. Runs coding agents on local models through Ollama or LM Studio, each in its own git worktree, and builds, tests and lints their changes before you approve them. Open source (MIT).
 
 ### IDE Extensions
 
