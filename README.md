@@ -309,6 +309,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [CodeFlash AI](https://www.codeflash.ai/) — A CLI and CI tool for optimizing Python code using AI.
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
+- [ProdSeal](https://github.com/0xheycat/prodseal) - Zero-dependency codebase preflight scanner (66 rules, pre-bucket secret redaction, SARIF 2.1.0), deterministic 5-pillar readiness scorer, headless CDP DOM metrology probe (WCAG 2.2 AA, CWV), and portable AI agent skill (`npx prodseal scan .`, MIT).
 
 ---
 
