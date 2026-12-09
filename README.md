@@ -309,6 +309,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [CodeFlash AI](https://www.codeflash.ai/) — A CLI and CI tool for optimizing Python code using AI.
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
+- [Explore-Compile-Replay](https://github.com/pierridotite/explore-compile-replay) — An AI agent explores your app once; its path is compiled into a plain test file that replays in CI with no model, with a bounded repair when the UI changes. Open source.
 
 ---
 
