@@ -314,6 +314,8 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 
 ## Agent Infrastructure
 
+- [AskedNotTrained](https://github.com/radelqui/asked-not-trained) — Code gate for coding agents that compares the agent's plan with the owner's request, as typed, before any work starts, and blocks writes until the plan matches; the judge is an AI model the user chooses. Open source (AGPL v3), a fork of GeneralStaff.
+
 ### Multi-Agent Orchestration
 
 Platforms for running multiple AI coding agents in parallel with workspace isolation:
