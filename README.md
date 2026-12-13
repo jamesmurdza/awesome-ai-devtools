@@ -271,6 +271,7 @@ Integrations that automatically review pull requests and suggest code fixes:
 - [CodeHawk](https://codehawk.crossgen-ai.com) — GitHub App that installs in seconds and reviews pull requests automatically, posting inline comments on bugs, security vulnerabilities, and logic errors.
 - [Grit](https://app.grit.io) — GitHub-integrated agent for automating maintenance tasks and other development work.
 - [PR Triage](https://pr-triage-web.vercel.app) — Open source PR evaluation tool that scores pull requests on six quality dimensions with diff evidence. BYOK, MIT licensed.
+- [Monoscope](https://monoscopehq.com) — Open-source observability that investigates production errors from your logs, traces and API payloads, posts the root cause to Slack and opens a pull request with the fix.
 
 ### CI/CD & Testing Automation
 
