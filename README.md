@@ -417,6 +417,7 @@ Tools for monitoring token usage and API costs across AI providers:
 ---
 
 ## Specialized Tools
+- [agentlapse](https://github.com/farisbasha/agentlapse) — Local-only CLI that turns Claude Code and Codex session logs plus git history into a gource-style timelapse of agents building a repo, with a scrubbable HTML viewer and MP4/GIF export.
 
 ### Git & Commit Helpers
 
