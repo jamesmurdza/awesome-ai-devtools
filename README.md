@@ -264,6 +264,8 @@ Native apps for AI-powered coding, terminal enhancement, and agent orchestration
 - [Clave](https://github.com/codika-io/clave) — Native macOS app for managing multiple Claude Code sessions in parallel, with split/grid layouts, session groups, SSH remote sessions, a git panel, conversation history, and usage analytics. Free, open-source (MIT), local-first.
 - [OpenCode Mobile](https://github.com/Eslamasabry/opencode-mobile-next) — Independent, open-source (MIT) Android app that installs its own Ubuntu (proot) and runs coding agents such as OpenCode, Claude Code and Codex on the phone, or connects to agents on your computer. Streaming chat, tool approvals from a notification or widget, diff review, in-app dev-server preview and a built-in terminal.
 
+- [Agent Notifications](https://github.com/777genius/agent-notifications) - Cross-platform notification companion for AI coding agents, with lifecycle hooks and an MCP tool for agent-requested desktop alerts, sounds, click-to-focus, and optional webhooks.
+
 ---
 
 ## Automated Workflows
