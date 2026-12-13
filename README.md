@@ -193,6 +193,7 @@ Tools that generate components, mockups, and frontend code from text prompts or 
 Autonomous AI agents that work on existing codebases to fix bugs, refactor code, and create pull requests:
 
 - [Factory](https://www.factory.ai/) — Agent-native software development platform with "Droids" that work across IDE, terminal, CLI, Slack/Teams, and CI/CD. Handles refactors, incident response, and migrations.
+- [Fixa](https://fixa.dev/jules) — Cloud coding agent that turns GitHub issues into pull requests, runs repository tests, and resumes unfinished tasks from a Google Jules export.
 - [Jules](https://jules.google.com/) — Google's asynchronous AI coding agent that integrates with GitHub. Handles bug fixes, code changes, and multi-file tasks autonomously in the background, creating pull requests for review.
 - [Potpie](https://potpie.ai) — Open source AI agents for codebase Q&A, testing, debugging, and system design.
 
