@@ -332,7 +332,7 @@ Secure isolated environments for running AI coding agents with controlled access
 - [brood-box](https://github.com/stacklok/brood-box) — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control.
 - [Open Agent](https://github.com/Th0rgal/openagent) — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator. Six [Claude Code skills](https://github.com/metalbear-co/skills) cover quickstart, config, operator setup, CI, DB branching, and Kafka splitting; install via `/plugin marketplace add metalbear-co/skills`.
-- [ModJolt](https://github.com/modjolt/modjolt) — Claude Code skill and CLI that saves an agent's change to your local copy of an open-source app as a verified mod: checks prove it works, other people's mods install only after your approval with install, build and checks sandboxed (seatbelt on macOS, bubblewrap on Linux). Pre-release.
+- [ModJolt](https://github.com/modjolt/modjolt) — Claude Code skill and CLI that saves an agent's change to your local copy of an open-source app as a verified mod: checks prove it works, and other people's mods run only after your approval, with install, build and checks sandboxed (Seatbelt on macOS, bubblewrap on Linux). Pre-release: CLI mods complete on macOS; mods whose checks drive a browser stop after approval on macOS.
 
 ### Configuration & Context Management
 
