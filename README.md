@@ -289,6 +289,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery) — Open-source (MIT) CLI that grades an AI agent's recorded transcripts on 18 behavior tests with a judge model you choose (a local Ollama model needs no key). Tests it cannot evidence are reported NOT TESTED, each failure comes with fix guidance, and a GitHub Action (local or hosted mode) can gate CI.
 
 ---
 
