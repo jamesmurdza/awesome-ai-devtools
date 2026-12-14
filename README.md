@@ -134,6 +134,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU. Prebuilt macOS/Linux binaries, MIT.
 
 ---
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) — Open-source Claude Code plugin for checking crawlability, broken links, page metadata, and JSON-LD.
 
 ## Web-Based Tools
 
