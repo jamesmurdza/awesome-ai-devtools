@@ -290,6 +290,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [Hyperglove](https://github.com/hyperglove/hyperglove-mcp-client) — Deterministic pre-merge PR verification, anti-tamper test checks, and merge queue verdicts for parallel AI coding agents via Streamable HTTP MCP (`https://mcp.hyperglove.ai/mcp`) and GitHub Actions.
 
 ---
 
