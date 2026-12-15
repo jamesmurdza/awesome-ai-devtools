@@ -139,7 +139,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [Marmot](https://marmot.sh) — Shell-native CLI that gives agents one command shape for AI, web search, scraping, and data enrichment across many providers. Designed for Claude Code, Codex, OpenCode, and similar harnesses; composes via shell pipes.
 - [ORCH](https://github.com/oxgeneral/ORCH) — CLI runtime that coordinates Claude Code, OpenCode, Codex, and Cursor as a typed AI team. State machine (todo→review→done), auto-retry, inter-agent messaging, TUI dashboard.
 - [Octomind](https://github.com/muvon/octomind) — Session-based AI development assistant with MCP support, 7 LLM providers, and extensible architecture. Features plan-first workflow, semantic code search, and persistent memory.
-- [gripui](https://gripui.com/go/gh-ai-devtools?to=pricing) — Local CLI and stdio MCP server that lets coding agents (Claude Code, Codex, Gemini CLI, Copilot) drive Chrome over CDP or Firefox over WebDriver BiDi using numbered page refs, with mid-run human handoff for logins, 2FA, and CAPTCHAs. Commercial ($79/yr Solo Dev, $499/yr Pro Runner; no free tier).
+- [gripui](https://gripui.com/go/gh-ai-devtools?to=pricing) — Local CLI and stdio MCP server that lets coding agents (Claude Code, Codex, Gemini CLI, Copilot) drive Chrome over CDP or Firefox over WebDriver BiDi using numbered page refs, with mid-run human handoff for logins, 2FA, and CAPTCHAs. Commercial ($129/yr Solo Dev, $499/yr Pro Runner; no free tier).
 
 ---
 
