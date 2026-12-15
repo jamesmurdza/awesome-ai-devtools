@@ -132,6 +132,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [ORCH](https://github.com/oxgeneral/ORCH) — CLI runtime that coordinates Claude Code, OpenCode, Codex, and Cursor as a typed AI team. State machine (todo→review→done), auto-retry, inter-agent messaging, TUI dashboard.
 - [Octomind](https://github.com/muvon/octomind) — Session-based AI development assistant with MCP support, 7 LLM providers, and extensible architecture. Features plan-first workflow, semantic code search, and persistent memory.
 - [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU. Prebuilt macOS/Linux binaries, MIT.
+- [mcp-ssh-server](https://github.com/ridloabelian/mcp-ssh-server) — Zero-agent single-binary Go MCP server for multi-host SSH and SFTP fleet triage, using Bash AST parsing (`mvdan.cc/sh/v3`), per-host risk tiers, secret redaction, and atomic SFTP edits.
 
 ---
 
@@ -323,6 +324,7 @@ Secure isolated environments for running AI coding agents with controlled access
 - [brood-box](https://github.com/stacklok/brood-box) — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control.
 - [Open Agent](https://github.com/Th0rgal/openagent) — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator. Six [Claude Code skills](https://github.com/metalbear-co/skills) cover quickstart, config, operator setup, CI, DB branching, and Kafka splitting; install via `/plugin marketplace add metalbear-co/skills`.
+- [agent-undo](https://github.com/ridloabelian/agent-undo) — Open-source transactional firewall and MCP proxy that adds YAML policy enforcement, spend/mutation caps, cancelable grace windows with dry-run diffs, compensating rollbacks, and a SHA-256 SQLite audit chain to AI agent tool calls.
 
 ### Configuration & Context Management
 
