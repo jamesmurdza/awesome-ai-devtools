@@ -242,6 +242,7 @@ Native apps for AI-powered coding, terminal enhancement, and agent orchestration
 - [Vibe Island](https://vibeisland.app) — Native macOS notch panel for 18 AI coding CLIs (Claude Code, Codex, Gemini, Cursor, Droid, OpenCode, Copilot). Permission prompts appear in the notch, clicking a notification jumps back to the originating terminal pane, and the bar tracks usage limits per provider. Swift 6, AppKit + SwiftUI.
 - [Clave](https://github.com/codika-io/clave) — Native macOS app for managing multiple Claude Code sessions in parallel, with split/grid layouts, session groups, SSH remote sessions, a git panel, conversation history, and usage analytics. Free, open-source (MIT), local-first.
 - [OpenCode Mobile](https://github.com/Eslamasabry/opencode-mobile-next) — Independent, open-source (MIT) Android app that installs its own Ubuntu (proot) and runs coding agents such as OpenCode, Claude Code and Codex on the phone, or connects to agents on your computer. Streaming chat, tool approvals from a notification or widget, diff review, in-app dev-server preview and a built-in terminal.
+- [EdgeDock](https://github.com/z5396120-maker/edgedock) — macOS app that docks a slim rail at the screen edge with a bookmark for each running Claude Code, Codex and Antigravity session, showing step progress and which one is waiting on you. Permission requests and questions can be answered from the rail, it shows each vendor's remaining quota, and it includes an MCP server. Free, source-available.
 
 ---
 
