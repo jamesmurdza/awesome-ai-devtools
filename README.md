@@ -134,6 +134,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU. Prebuilt macOS/Linux binaries, MIT.
 
 ---
+- [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify) - MIT-licensed Python 3.10+ offline evidence-bundle verifier (stdlib SHA-256/MANIFEST.sha256, optional `cryptography` extra for Ed25519) and .NET vs SQL Server decimal rounding parity CLI for AI coding workflows, paired with a free, no-signup read-only MCP server at [quorumproof.com/mcp](https://quorumproof.com/docs/).
 
 ## Web-Based Tools
 
