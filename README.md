@@ -284,6 +284,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Wopee.io](https://wopee.io) — Autonomous visual regression testing platform with AI-powered test agents. Integrates with Playwright, Cypress, and Robot Framework.
 - [Test Gru](https://gru.ai/home#test-gru) — Provides enterprise-level unit test automation services.
 - [traceroot](https://traceroot.ai/) — Open-source observability and evaluation for AI agents, with automated fixes.
+- [Agentrail](https://github.com/agentrail-co/agentrail) — Apache-2.0 CLI, GitHub Action, and self-hosted core that tests whether AI agents can discover, read, and use your site, docs, API, and MCP server across 139 checks, with coding-agent fix prompts and sandbox simulations.
 - [Fine](https://fine.dev/?ref=awesome) — AI Dev Environment for automating mundane work. Integrate GitHub, Sentry, Linear. Get context-aware answers to questions. Plan, design and implement changes. Automate self-healing CI/CD.
 - [CodeFlash AI](https://www.codeflash.ai/) — A CLI and CI tool for optimizing Python code using AI.
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
