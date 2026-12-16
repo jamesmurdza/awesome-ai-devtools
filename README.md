@@ -289,6 +289,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [design-guard](https://github.com/madhav669/design-guard) — Open-source AST design-system linter, LSP/VS Code extension, and MCP server (`@madhavsharmaofficial/design-guard`) that catches raw HTML elements, hardcoded colors/spacing, accessibility bugs, and SSR hazards in AI-generated UI across 7 frameworks.
 
 ---
 
