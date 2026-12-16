@@ -116,6 +116,7 @@ Autonomous CLI agents that generate code, execute shell commands, and manage mul
 - [cmux](https://github.com/manaflow-ai/cmux) — A Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Features notification rings, in-app browser, SSH support, and Claude Code Teams integration.
 - [pi](https://pi.dev/) — Minimal, extensible terminal coding agent. TypeScript extensions, skills, prompt templates, and themes — all shareable as npm packages. Supports multiple LLM providers with a unified API.
 - [Nanocoder](https://github.com/Nano-Collective/nanocoder) — Local-first, open-source terminal coding agent built by a community collective. Bring your own model (Ollama, OpenRouter, or any OpenAI-compatible API) and keep your code on your machine. Native tool calling with XML fallback, MCP support, and file-based custom commands and tools.
+- [VibeFree](https://vibefree.dev) — Free, ad-supported coding agent for the terminal and VS Code. Edits files, runs shell commands with approval, and supports MCP servers. No subscription or API key; short ads fund each turn.
 
 ### CLI Utilities
 
