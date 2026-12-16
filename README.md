@@ -319,6 +319,7 @@ Platforms for running multiple AI coding agents in parallel with workspace isola
 
 Secure isolated environments for running AI coding agents with controlled access:
 
+- [B3IQ](https://b3iq.org/platform/sandboxes) — Managed isolated Linux microVM sandboxes for AI coding agents with snapshots, egress Vault secret injection, headless browsers, CLI (`b3iq`), and remote MCP.
 - [brood-box](https://github.com/stacklok/brood-box) — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control.
 - [Open Agent](https://github.com/Th0rgal/openagent) — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator.
