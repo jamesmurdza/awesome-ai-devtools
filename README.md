@@ -289,6 +289,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [lighthouse-optimizer](https://github.com/M-Alaa-Shanwani/lighthouse-optimizer) — Open-source agent skill and zero-dependency Node.js audit runner that automates closed-loop Lighthouse testing and verification across Performance, Accessibility, Best Practices, and SEO on mobile and desktop.
 
 ---
 
