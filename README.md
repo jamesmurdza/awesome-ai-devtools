@@ -176,6 +176,7 @@ Tools that generate components, mockups, and frontend code from text prompts or 
 - [Frontly](https://fronty.com/) — Converts uploaded images to HTML/CSS code.
 - [CSS Picker](https://csspicker.dev/) — Copy UI from Existing Design and Iterate with AI, support Copy CSS from website (by [CSS Picker Extension](https://chromewebstore.google.com/detail/csspicker-copy-css-from-w/laooinkgdapbcbjchpmihliljfnakkdh)), image to code and text to UI.
 - [Frontman](https://frontman.sh/) — Open-source AI coding agent that lives in your browser. Click any element, describe changes in plain English, get real code edits with hot reload. Supports Next.js, Vite (React, Vue, Svelte), and Astro.
+- [Silt](https://silt.app/) - Design on your live React app (Next.js or Vite) on a canvas while your own Claude Code, Codex or Cursor login edits the real code, with parallel agents in separate git worktrees and a GitHub pull request with before and after screenshots for each change.
 
 ### Coding Agents
 
