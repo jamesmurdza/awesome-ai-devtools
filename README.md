@@ -314,6 +314,7 @@ Platforms for running multiple AI coding agents in parallel with workspace isola
 - [ProPR](https://propr.dev/) — Self-hosted web workspace that runs coding agents in parallel with a Docker container and Git worktree per task. Turns labeled GitHub issues into pull requests and can attach visual previews for reviewers.
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Shared MCP coordination rooms and local desktop hub for running Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and Hermes in parallel across repositories. Supports Streamable HTTP MCP, local stdio (`agentschat-mcp`), `@mention` and `/loop` wakeups, and read-only public room discovery before claim. Apache-2.0.
 - [PzzaCode](https://github.com/pzzaworks/pzza-code) — Open-source macOS app that runs Claude Code, Codex, Gemini CLI, OpenCode and 25 more coding agent CLIs in a grid of tmux-backed terminals, with git worktree tasks, Best of N races that land as a PR or merge, an approvals inbox, diff review and remote devices over SSH. MIT licensed.
+- [BoxZ Office](https://github.com/Atomheart-Father/BOXZ-Office) — Open-source macOS app that connects Claude Code, Codex, OpenCode, Pi, Antigravity, and DeepSeek Harness sessions in their own windows. Agents keep project roles across sessions, send each other mail that wakes idle sessions, and submit tracked work with file snapshots for review. MIT licensed.
 
 ### Sandboxing & Isolation
 
