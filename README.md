@@ -134,6 +134,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU. Prebuilt macOS/Linux binaries, MIT.
 
 ---
+- [GenMagic](https://genmagic.co/developers) - CLI (`npm i -g genmagic`), remote MCP server, and OpenAI-compatible API giving coding agents (Claude Code, Cursor, Codex) access to 450+ image, video, editable SVG, speech, and music models on one pay-as-you-go key.
 
 ## Web-Based Tools
 
