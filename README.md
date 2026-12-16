@@ -96,6 +96,7 @@ Plugins that add AI-powered completion, chat, and refactoring to existing code e
 ## Terminal
 
 ### Terminal Agents
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Local Rust MCP server and Chrome extension for driving your real signed-in Chrome and desktop apps in the background.
 
 Autonomous CLI agents that generate code, execute shell commands, and manage multi-file workflows:
 
