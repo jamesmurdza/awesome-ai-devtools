@@ -322,6 +322,7 @@ Secure isolated environments for running AI coding agents with controlled access
 - [brood-box](https://github.com/stacklok/brood-box) — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control.
 - [Open Agent](https://github.com/Th0rgal/openagent) — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator.
+- [bead](https://bead.run) — Cloud Linux microVMs for running AI coding agents, with cloud worktrees, detached agent runs, snapshots, forks and pause/resume. E2B-compatible API, `bead` CLI and an MCP server.
 
 See [Awesome AI Sandboxes](https://github.com/jamesmurdza/awesome-ai-sandboxes).
 
