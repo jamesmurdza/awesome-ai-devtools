@@ -381,6 +381,7 @@ Tools that auto-generate documentation, diagrams, and changelogs from source cod
 - [DocuPilot](https://docupilot-alpha.vercel.app) — GitHub App that auto-updates README, CHANGELOG, and API docs on every push using AI.
 - [DocuWriter.ai](https://www.docuwriter.ai/) — AI-powered web app to generate automated Code & API documentation from your source code files.
 - [EkLine](https://ekline.io/) — AI-powered documentation tool with quality checks, style guide enforcement, and automatic doc generation.
+- [tday.com](https://tday.com) — Plugin for Claude Code, Cursor and Codex that records narrated demo videos of your app for docs and changelogs, and adds them to Mintlify or GitBook docs.
 
 ---
 
