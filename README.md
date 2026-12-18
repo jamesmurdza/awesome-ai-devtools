@@ -291,6 +291,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [AlertOnDown](https://alertondown.com) — AI-native uptime monitoring & CI/CD reliability with a 12-tool OAuth 2.1 MCP server for coding agents, GitHub Action deploy waterfall gates, OpenTofu/Terraform provider, and 25 free commercial monitors.
 
 ---
 
