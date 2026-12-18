@@ -159,6 +159,7 @@ Platforms that scaffold and deploy full-stack applications from natural language
 - [Taskade Genesis](https://www.taskade.com/create) — AI-powered platform for building custom AI agents, workflows, and apps using natural language. Automatic model routing, or your own OpenAI, Anthropic or Google key on Pro and up, open-source MCP server.
 - [Berrry](https://berrry.app) — Twitter app generator that transforms social media posts into functional web applications. Turn tweets and Reddit content into complete apps with unique subdomains.
 - [Fastshot](https://fastshot.ai/) — AI driven no-code platform for building and deploying mobile apps.
+- [Turbofy](https://turbofy.com) — AI app builder for internal tools and client portals: describe the app in plain language, or build tables, apps and flows from Claude Code, Codex, Cursor or OpenCode through the hosted Turbofy MCP server. Free plan available.
 
 ### UI Generators
 
