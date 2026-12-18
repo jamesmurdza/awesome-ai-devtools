@@ -289,6 +289,7 @@ Integrations that automatically review pull requests and suggest code fixes:
 - [PR Triage](https://pr-triage-web.vercel.app) — Open source PR evaluation tool that scores pull requests on six quality dimensions with diff evidence. BYOK, MIT licensed.
 - [prpack-action](https://github.com/Lucas2944/prpack-action) — GitHub Action that runs prpack on every PR, uploads the packed markdown as an artifact, and posts a summary comment. MIT.
 - [Issue AI Agent](https://github.com/alexyan0431/issue-ai-agent) — Open source GitHub Action that auto-classifies, labels, and replies to issues using AI. Detects duplicates and handles follow-up comments. Supports Claude, OpenAI, and OpenAI-compatible APIs (BYOK). MIT licensed.
+- [ReviewRouter](https://github.com/777genius/review-router-ai) — Free-to-start, self-hostable AI code review with up to 9.5x faster reviews and 14.7x fewer tokens than a general-purpose agent (upstream OpenCodeReview benchmark). A dashboard manages review memory, skills, MCP tools and statistics.
 
 ### CI/CD & Testing Automation
 
