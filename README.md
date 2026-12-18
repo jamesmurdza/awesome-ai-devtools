@@ -131,6 +131,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [ORCH](https://github.com/oxgeneral/ORCH) — CLI runtime that coordinates Claude Code, OpenCode, Codex, and Cursor as a typed AI team. State machine (todo→review→done), auto-retry, inter-agent messaging, TUI dashboard.
 - [Octomind](https://github.com/muvon/octomind) — Session-based AI development assistant with MCP support, 7 LLM providers, and extensible architecture. Features plan-first workflow, semantic code search, and persistent memory.
 - [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU. Prebuilt macOS/Linux binaries, MIT.
+- [Continuum Cryo Vault](https://github.com/continuum-spec/continuum) — Open-source zero-knowledge Python CLI and Cloudflare Workers + D1 sync backend for lossless, client-side encrypted backup of coding-agent chat logs (Claude Code, Cursor via read-only SQLite snapshot, Codex CLI, OpenClaw, Antigravity) and ChatGPT/Claude/Gemini export ZIPs. Uses per-chunk HKDF-SHA256 + AES-256-GCM/ChaCha20-Poly1305 with AAD binding, keyed-HMAC opaque chunk IDs, an offline 2-second cryptographic `self-test`, and optional `--local-out` BYO storage. MIT.
 
 ---
 
