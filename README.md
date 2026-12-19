@@ -175,6 +175,7 @@ Tools that generate components, mockups, and frontend code from text prompts or 
 - [Frontly](https://fronty.com/) — Converts uploaded images to HTML/CSS code.
 - [CSS Picker](https://csspicker.dev/) — Copy UI from Existing Design and Iterate with AI, support Copy CSS from website (by [CSS Picker Extension](https://chromewebstore.google.com/detail/csspicker-copy-css-from-w/laooinkgdapbcbjchpmihliljfnakkdh)), image to code and text to UI.
 - [Frontman](https://frontman.sh/) — Open-source AI coding agent that lives in your browser. Click any element, describe changes in plain English, get real code edits with hot reload. Supports Next.js, Vite (React, Vue, Svelte), and Astro.
+- [BrowserMoon](https://www.browsermoon.com) — Website and app templates made for AI coding tools like Claude Code and Cursor, with a free AI design assistant (MonAI) and an MCP server for template search, DESIGN.md extraction and UX audits.
 
 ### Coding Agents
 
