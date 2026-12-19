@@ -291,6 +291,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [Emuly](https://github.com/codewarnab/emuly) — Free, open-source (MIT) Android emulator in the cloud for AI coding agents. Runs real Android phones in your own GitHub Codespaces; agents install APKs, tap, read the screen and stream video through an HTTP API, CLI and agent skill.
 
 ---
 
