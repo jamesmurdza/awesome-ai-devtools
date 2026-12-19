@@ -208,6 +208,7 @@ Tools that generate, explain, and optimize SQL queries from natural language:
 - [TEXT2SQL.AI](https://www.text2sql.ai/) — AI-powered SQL query builder. Translate, explain and fix complex SQL queries using plain English.
 - [SQLAI.ai](https://www.sqlai.ai/) — AI generates, fixes, explains and optimizes SQL queries. Ability to add your own database schema and train AI to understand it.
 - [Beekeeper Studio](https://www.beekeeperstudio.io/) — Desktop SQL editor with AI Shell, an AI SQL assistant that explores your schema, writes queries, and only runs them after you approve. Bring your own LLM API key; requests go directly to your provider. AI Shell is available in the paid tiers.
+- [Freight AI Governance & TMS SQL Readiness Framework](https://github.com/stjmelliott/freight-ai-governance-framework) - Open-source MIT Node.js and Python 12-factor TMS SQL data-readiness and AI governance evaluator (read-replica isolation, schema normalization, PII redaction, and GL tie-out checks) with an interactive browser scorecard ([strongtoweronline.com](https://strongtoweronline.com/calculators/freight-ai-governance-scorecard)) and public Freight REST/MCP API ([strongtoweronline.com/api](https://strongtoweronline.com/api)) by [Strong Tower Consulting](https://strongtoweronline.com/ai-consulting).
 
 ### Snippet & Utility Tools
 
