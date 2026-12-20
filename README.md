@@ -231,6 +231,7 @@ Native apps for AI-powered coding, terminal enhancement, and agent orchestration
 - [Warp](https://www.warp.dev/) — AI-powered terminal with team knowledge sharing and command suggestions.
 - [Pieces](https://pieces.app/) — AI-powered snippet manager and context engine with desktop app and browser extension.
 - [Screenpipe](https://screenpipe.com) — Local-first desktop work memory that gives Claude Code, Codex, and other agents searchable screen and audio context.
+- [ReMynd](https://remyndai.com) — Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
 - [Memex](https://memex.tech/) — Build anything in any stack, with just natural language, on your desktop.
 - [Mantra](https://mantra.gonewx.com) — Desktop session time machine for AI coding tools. Captures and restores full conversation state for Claude Code, Cursor, and Windsurf — like quicksave for your AI sessions. Free for macOS.
 - [Nimbalyst](https://nimbalyst.com) - An agent management environment for Claude Code and Codex. Interactive visual editing of markdown, mockups, excalidraw, code. Parallel session management.
