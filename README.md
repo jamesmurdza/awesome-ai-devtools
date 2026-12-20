@@ -134,6 +134,8 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU.
 
 ---
+- [x402-agent-tools](https://github.com/Csababoss-ai/x402-agent-tools) — Open-source MCP server, CLI, and TypeScript client exposing 100 pay-per-call x402 API tools (web/SEO/GEO audits, package/repo security, finance, crypto, leads, and transcripts) for Claude, Cursor, and autonomous agents.
+
 
 ## Web-Based Tools
 
