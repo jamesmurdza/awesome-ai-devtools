@@ -132,6 +132,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [ORCH](https://github.com/oxgeneral/ORCH) — CLI runtime that coordinates Claude Code, OpenCode, Codex, and Cursor as a typed AI team. State machine (todo→review→done), auto-retry, inter-agent messaging, TUI dashboard.
 - [Octomind](https://github.com/muvon/octomind) — Session-based AI development assistant with MCP support, 7 LLM providers, and extensible architecture. Features plan-first workflow, semantic code search, and persistent memory.
 - [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU.
+- [gripui](https://gripui.com) — Local CLI and stdio MCP server that lets coding agents (Claude Code, Codex, Gemini CLI, Copilot) drive Chrome over CDP or Firefox over WebDriver BiDi using numbered page refs, with mid-run human handoff for logins, 2FA, and CAPTCHAs. Commercial ($129/yr Solo Dev, $499/yr Pro Runner; no free tier).
 
 ---
 
