@@ -273,6 +273,8 @@ Integrations that automatically review pull requests and suggest code fixes:
 - [PR Triage](https://pr-triage-web.vercel.app) — Open source PR evaluation tool that scores pull requests on six quality dimensions with diff evidence. BYOK, MIT licensed.
 - [SuperDiffs](https://www.superdiffs.com/) — GitHub App that reviews pull requests and comments only when it can name how the code fails, after a second AI pass checks the finding. Free for open source.
 
+- [Perfloop](https://perfloop.ai) — Always-on engineering agent that finds performance regressions, concurrency and correctness bugs, and security flaws, proving each fix with paired benchmarks or a failing-before/passing-after test verified independently before opening a pull request. Connects over remote MCP to Claude Code, Codex, Cursor, VS Code, and ChatGPT.
+
 ### CI/CD & Testing Automation
 
 Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
