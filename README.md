@@ -199,6 +199,7 @@ Tools for understanding, navigating, and getting answers about existing codebase
 - [Reflex](https://github.com/reflex-search/reflex) — Local-first, full-text code search engine built for AI coding agents. Sub-100ms search across 10k+ files via trigram indexing, with structured JSON output and an optional MCP server so agents can query your entire codebase in a single tool call.
 - [CocoIndex Code](https://github.com/cocoindex-io/cocoindex-code) — AST/tree-sitter code search engine and MCP server that indexes a codebase and returns compact, relevant snippets so coding agents retrieve just what they need and use less context. Open-source, runs locally, Python.
 - [GitDiagram](https://gitdiagram.com) — Turn any GitHub repository into an interactive architecture diagram by replacing "hub" with "diagram" in its URL. Components link to their source files; includes a written explanation, Mermaid export and a free remote MCP server. Open source (MIT).
+- [Clew](https://github.com/RutaTang/Clew) — An open-source Integrated Understanding Environment (IUE) for reading, exploring, and understanding AI-generated and human-written code, with AI explanations, architecture maps, call graphs and guided walkthroughs. Desktop app for macOS and Linux.
 
 ### Database & SQL
 
