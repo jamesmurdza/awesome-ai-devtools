@@ -327,6 +327,7 @@ Secure isolated environments for running AI coding agents with controlled access
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator.
 
 See [Awesome AI Sandboxes](https://github.com/jamesmurdza/awesome-ai-sandboxes).
+- [txguard](https://github.com/aniketatgithub/txguard) - Flight recorder for AI coding agents: mutating tool calls are journaled outside the workspace before they run, `txguard log` shows what the agent did, and `txguard undo` restores the before-state while refusing to clobber later edits. Deterministic policy checks, stdlib-only Python, no telemetry. MIT.
 
 ### Configuration & Context Management
 
