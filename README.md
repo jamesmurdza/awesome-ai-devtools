@@ -131,6 +131,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [ORCH](https://github.com/oxgeneral/ORCH) — CLI runtime that coordinates Claude Code, OpenCode, Codex, and Cursor as a typed AI team. State machine (todo→review→done), auto-retry, inter-agent messaging, TUI dashboard.
 - [Octomind](https://github.com/muvon/octomind) — Session-based AI development assistant with MCP support, 7 LLM providers, and extensible architecture. Features plan-first workflow, semantic code search, and persistent memory.
 - [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU.
+- [Rico](https://github.com/rico-agency/rico-agent) — Open-source team of AI agents (analyst, dev, reviewer, QA…) that takes a ticket to a pull request inside Claude Code, Codex, OpenCode or Antigravity. Each step waits for your approval, and nothing is added to the repository that your team can see.
 
 ---
 
