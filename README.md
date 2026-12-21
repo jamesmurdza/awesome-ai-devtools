@@ -366,6 +366,8 @@ Tools for monitoring token usage and API costs across AI providers:
 - [CostGoat](https://costgoat.com) — Privacy-first menubar app for tracking AI agent quotas (Claude Code, Codex, Kimi, Z.ai) and LLM API costs (OpenAI, OpenRouter, Anthropic, ElevenLabs) in real-time. Also covers cloud spend and SaaS subscriptions.
 
 ---
+- [TokenCut](https://github.com/mayleaf/tokencut) — Open-source LLM API cost optimizer, CLI, and MCP server for modeling prompt caching, batch APIs, and tiered model routing savings across Claude, OpenAI, Gemini, and DeepSeek.
+
 
 ## Specialized Tools
 
