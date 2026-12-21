@@ -323,6 +323,7 @@ Platforms for running multiple AI coding agents in parallel with workspace isola
 Secure isolated environments for running AI coding agents with controlled access:
 
 - [brood-box](https://github.com/stacklok/brood-box) — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control.
+- [Mudroom](https://github.com/Kernel-Hunter/mudroom) — Native macOS app and CLI that runs coding agents (Claude Code, Codex, Gemini CLI, Aider, opencode) in a Linux micro-VM on a copy-on-write clone of your project, with a network allowlist and pull-request-style diff review. MIT.
 - [Open Agent](https://github.com/Th0rgal/openagent) — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator.
 
