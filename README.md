@@ -319,6 +319,8 @@ Platforms for running multiple AI coding agents in parallel with workspace isola
 - [PzzaCode](https://github.com/pzzaworks/pzza-code) — Open-source macOS app that runs Claude Code, Codex, Gemini CLI, OpenCode and 25 more coding agent CLIs in a grid of tmux-backed terminals, with git worktree tasks, Best of N races that land as a PR or merge, an approvals inbox, diff review and remote devices over SSH.
 - [Goodboy](https://goodboy-ai.dev/) — Open source (MIT) desktop app for macOS and Linux that runs Claude Code, Codex, Cursor, Gemini and local models side by side, one git worktree per agent. A Lead agent splits the goal into steps and picks a light or heavy model for each; nothing is pushed until you say so.
 
+- [Markus](https://github.com/markus-global/markus) — Open-source, self-hostable AI workforce platform for building and running teams of AI agents; role-based agents, task delegation, persistent memory, and inter-agent communication. Apache-2.0.
+
 ### Sandboxing & Isolation
 
 Secure isolated environments for running AI coding agents with controlled access:
