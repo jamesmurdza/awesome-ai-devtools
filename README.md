@@ -352,6 +352,8 @@ Tools that manage and sync AI agent configurations, rules, and context across ed
 - [GAAI Framework](https://github.com/Fr-e-d/GAAI-framework) — Drop-in governance layer for AI coding tools. Backlog-first delivery, cross-session memory, decision tracking, QA gates, and autonomous delivery daemon. Works with Claude Code, Cursor, Codex CLI, Gemini CLI, Windsurf. Markdown + YAML + bash.
 - [Harbor](https://github.com/gethrbr/harbor) - Local memory and guardrails shared by Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and OpenCode. Correct one agent and the others follow the same rule, block commands like `git push --force` in every agent, and find rule files that repeat or disagree.
 
+- [Vicem](https://github.com/RAKKUNN/vicem) — Zero-dependency AI coding agent context baton, 80–90% AST-like code skeletonizer with lossless on-demand MCP rehydration (`vicem_rehydrate`), and cross-platform desktop utility GUI (`vicem gui`). Harvests live transcripts and secret-redacted git state across 12 coding agents (Claude Code, Codex CLI, Gemini CLI, Cursor, Windsurf, Antigravity, OpenCode, Aider). Pure Node.js built-ins, MIT.
+
 ### Usage Analytics & Cost Tracking
 
 Tools for monitoring token usage and API costs across AI providers:
