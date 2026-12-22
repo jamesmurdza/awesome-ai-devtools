@@ -291,6 +291,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [CodeFlash AI](https://www.codeflash.ai/) — A CLI and CI tool for optimizing Python code using AI.
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
+- [Testence](https://github.com/kiselas/testence) — Skills for coding agents to write Playwright tests and investigate failures using UI and API evidence from pytest.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
 
 ---
