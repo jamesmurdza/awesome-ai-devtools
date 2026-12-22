@@ -292,6 +292,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [grasp](https://github.com/GidiGumDrop/grasp) - Open-source Rust CLI that turns `AGENTS.md` code rules into fast, deterministic checks for coding agents across Python, Rust, TypeScript/JS, and Go, with git-diff test guards, SARIF output, and a built-in MCP server.
 
 ---
 
