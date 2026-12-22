@@ -366,6 +366,12 @@ Tools for monitoring token usage and API costs across AI providers:
 - [WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) — Windows system tray app for monitoring Claude Code token usage in real time. Displays per-session token counts, costs, context window usage, and tool call breakdowns; fetches 5h/1w rate-limit data from the Anthropic API with optional statusLine bridge integration for live data without polling.
 - [CostGoat](https://costgoat.com) — Privacy-first menubar app for tracking AI agent quotas (Claude Code, Codex, Kimi, Z.ai) and LLM API costs (OpenAI, OpenRouter, Anthropic, ElevenLabs) in real-time. Also covers cloud spend and SaaS subscriptions.
 
+### Privacy & Redaction
+
+Tools that protect sensitive data sent by AI agents:
+
+- [AgentRedactor](https://github.com/Negative-Star-Innovators/AgentRedactor) — Local privacy proxy for coding agents that uses on-device NER and custom rules to redact PII and secrets from LLM requests, then restores values in responses.
+
 ---
 
 ## Specialized Tools
