@@ -134,6 +134,8 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [Agent Tree](https://github.com/MikeGT4/agent-tree) - Terminal side pane for Claude Code that shows every sub-agent as a live tree with context use, tokens and cost per agent, lets you stop or redirect running agents, and can hand simple tasks to a local model (Ollama, LM Studio).
 
 ---
+- [x402-agent-tools](https://github.com/Csababoss-ai/x402-agent-tools) — Open-source MCP server, CLI, and TypeScript client exposing 100 pay-per-call x402 API tools (web/SEO/GEO audits, package/repo security, finance, crypto, leads, and transcripts) for Claude, Cursor, and autonomous agents.
+
 
 ## Web-Based Tools
 
