@@ -136,6 +136,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 ---
 
 ## Web-Based Tools
+- [Browser CLI](https://browser-cli.sh) — Lets Claude Code, Codex, Cursor or any shell agent read, click and type in the Chrome, Arc, Brave, Edge or Firefox you're already signed into, each agent in its own tabs. Open source (Apache-2.0).
 
 ### App Builders
 
