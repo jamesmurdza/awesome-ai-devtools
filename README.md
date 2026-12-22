@@ -366,6 +366,7 @@ Tools for monitoring token usage and API costs across AI providers:
 - [WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) — Windows system tray app for monitoring Claude Code token usage in real time. Displays per-session token counts, costs, context window usage, and tool call breakdowns; fetches 5h/1w rate-limit data from the Anthropic API with optional statusLine bridge integration for live data without polling.
 - [CostGoat](https://costgoat.com) — Privacy-first menubar app for tracking AI agent quotas (Claude Code, Codex, Kimi, Z.ai) and LLM API costs (OpenAI, OpenRouter, Anthropic, ElevenLabs) in real-time. Also covers cloud spend and SaaS subscriptions.
 
+- [PromptBill](https://github.com/danielneuron/promptbill) — Local-first, zero-dependency CLI & VS Code/Cursor extension that parses Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code token logs, maps spend to Git repositories, and generates client pass-through PDF & Xero/QuickBooks invoices. MIT open-core.
 ---
 
 ## Specialized Tools
