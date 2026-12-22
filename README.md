@@ -386,6 +386,7 @@ Tools that auto-generate documentation, diagrams, and changelogs from source cod
 - [DocuPilot](https://docupilot-alpha.vercel.app) — GitHub App that auto-updates README, CHANGELOG, and API docs on every push using AI.
 - [DocuWriter.ai](https://www.docuwriter.ai/) — AI-powered web app to generate automated Code & API documentation from your source code files.
 - [EkLine](https://ekline.io/) — AI-powered documentation tool with quality checks, style guide enforcement, and automatic doc generation.
+- [BoringRank SEO & AEO MCP](https://github.com/boringrank/boringrank-seo-mcp) - Open-source (MIT) zero-dependency Python MCP server and grounded AI SEO Agent ([live demo](https://boringrank.com/app/setup?demo=foldcheck&lang=en)) for logged-out HTML backlink verification, `noindex` & AI-crawler (`GPTBot`/`PerplexityBot`/`ClaudeBot`) checks, and 9-layer directory scoring.
 
 ---
 
