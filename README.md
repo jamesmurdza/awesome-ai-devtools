@@ -1,4 +1,4 @@
-# ⚡️🧑‍💻 Awesome AI-Powered Developer Tools
+﻿# ⚡️🧑‍💻 Awesome AI-Powered Developer Tools
 
 This is a curated list of AI-powered developer tools. These tools leverage AI to assist developers in tasks such as code completion, refactoring, debugging, documentation, and more.
 
@@ -340,6 +340,7 @@ Tools that manage and sync AI agent configurations, rules, and context across ed
 - [LynxPrompt](https://github.com/GeiserX/LynxPrompt) — Self-hostable platform for managing AI IDE configuration files. Generates, syncs, and shares configs (.cursorrules, CLAUDE.md, copilot-instructions.md, etc.) across 30+ AI coding assistants via web UI, REST API, CLI, and federated blueprint marketplace.
 - [openai/plugins](https://github.com/openai/plugins) — Official OpenAI plugin examples catalog for Codex, covering common development workflows including code review, debugging, documentation, and security. 12k+ stars. Successor to openai/skills, which is now deprecated and points here.
 - [Domscribe](https://www.domscribe.com/) — Pixel-to-code bridge that captures runtime context (props, state, source location) from running web apps and exposes it to AI coding agents via MCP.
+- [TabLens MCP](https://github.com/Juanwar89/tablens-mcp) — Open-source Chrome MV3 extension and Python/C++20 MCP server that shares opt-in logged-in browser tabs with AI coding agents (Claude Code, Cursor, Antigravity, VS Code) using 96.7% fewer context tokens, local secret redaction, and human Approve/Reject action gates.
 - [faf-cli](https://github.com/Wolfe-Jam/faf-cli) — CLI that authors a repository's AI context as one typed source file (project.faf) and projects it to CLAUDE.md, AGENTS.md, GEMINI.md, and .cursorrules, re-deriving them from the detected stack as the code changes. The .faf format is IANA-registered (application/vnd.faf+yaml); a deterministic score rates context completeness.
 - [ContextMCP](https://contextmcp.ai) — Self-hosted semantic search across documentation from various sources for AI agents.
 - [AgentsKB](https://agentskb.com) — Knowledge base with 39K+ researched technical Q&As accessible via MCP server, REST API, or web search. Integrates with Claude Code, Cursor, and Cline.
