@@ -292,6 +292,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [HardenShip](https://github.com/TranHoaiPhu/hardenship) — Open-source, zero-dependency SAST and UTF-8/UTF-16-LE secret scanner (redacted output), `dist/` release-artifact gate (sourcemaps, `.pyc`, `.pdb`, backups, signatures), GitHub Action with SARIF 2.1.0, pre-commit hooks, and stdio MCP server with coding-agent skills. MIT.
 
 ---
 
