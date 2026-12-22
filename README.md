@@ -274,6 +274,8 @@ Integrations that automatically review pull requests and suggest code fixes:
 - [PR Triage](https://pr-triage-web.vercel.app) — Open source PR evaluation tool that scores pull requests on six quality dimensions with diff evidence. BYOK, MIT licensed.
 - [SuperDiffs](https://www.superdiffs.com/) — GitHub App that reviews pull requests and comments only when it can name how the code fails, after a second AI pass checks the finding. Free for open source.
 
+- [Independent Review Toolkit](https://github.com/redamancy231-create/independent-review-toolkit) — Multi-model independent code review toolkit with SOP templates, adversarial challenge framework, and prompts validated across 5 LLM backends. CC BY 4.0.
+
 ### CI/CD & Testing Automation
 
 Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
