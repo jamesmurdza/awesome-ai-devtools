@@ -162,6 +162,8 @@ Platforms that scaffold and deploy full-stack applications from natural language
 - [Blink](https://blink.new) — AI app builder that turns prompts into full-stack web apps and native iOS/Android apps (Expo, React Native), with built-in database, auth, file storage and hosting, plus two-way GitHub sync.
 - [Greta.sh](https://www.greta.sh/) — AI app builder that turns a chat prompt into a full-stack web app with user accounts, a database and file uploads, and deploys it in one click.
 
+- [Vibld](https://vibld.com) — Open-source AI app builder that generates plain React, TypeScript and Vite apps with publish to GitHub, Cloudflare or Docker.
+
 ### UI Generators
 
 Tools that generate components, mockups, and frontend code from text prompts or design files:
