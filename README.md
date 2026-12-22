@@ -245,6 +245,7 @@ Native apps for AI-powered coding, terminal enhancement, and agent orchestration
 - [OpenCode Mobile](https://github.com/Eslamasabry/opencode-mobile-next) — Independent, open-source (MIT) Android app that installs its own Ubuntu (proot) and runs coding agents such as OpenCode, Claude Code and Codex on the phone, or connects to agents on your computer. Streaming chat, tool approvals from a notification or widget, diff review, in-app dev-server preview and a built-in terminal.
 - [Orbtile](https://orbtile.com) - Status pad for Claude Code, Codex, ZCode, Antigravity, and Kimi Code on a Mac, Windows PC, iPhone, Android phone, Logitech MX Creative Keypad, or Elgato Stream Deck MK.2 (other Stream Deck models are experimental).
 
+- [Can](https://can.zeeland.studio) — Local-first infinite canvas for notes, diagrams, mind maps, and flowcharts with a built-in MCP server and TypeScript SDK so AI coding agents can read, create, and arrange visual workspaces alongside developers.
 ---
 
 ## Automated Workflows
