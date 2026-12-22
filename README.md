@@ -28,6 +28,7 @@ This is a curated list of AI-powered developer tools. These tools leverage AI to
   - [Multi-Agent Orchestration](#multi-agent-orchestration)
   - [Sandboxing & Isolation](#sandboxing--isolation)
   - [Configuration & Context Management](#configuration--context-management)
+  - [Debugging & Replay](#debugging--replay)
   - [Usage Analytics & Cost Tracking](#usage-analytics--cost-tracking)
 - [Specialized Tools](#specialized-tools)
   - [Git & Commit Helpers](#git--commit-helpers)
@@ -351,6 +352,12 @@ Tools that manage and sync AI agent configurations, rules, and context across ed
 - [SwarmVault](https://github.com/swarmclawai/swarmvault) - Local-first RAG knowledge vault and MCP server. Compiles raw sources (books, notes, transcripts, exports, datasets, slide decks, files, URLs, code) into a durable markdown wiki with a knowledge graph and a hybrid SQLite FTS plus embeddings index. The bundled MCP server (`npx -y @swarmvaultai/cli mcp`) gives Claude Code, Codex, OpenCode, and any MCP client page search, page reads, source listing, query, ingest, compile, and lint tools.
 - [GAAI Framework](https://github.com/Fr-e-d/GAAI-framework) — Drop-in governance layer for AI coding tools. Backlog-first delivery, cross-session memory, decision tracking, QA gates, and autonomous delivery daemon. Works with Claude Code, Cursor, Codex CLI, Gemini CLI, Windsurf. Markdown + YAML + bash.
 - [Harbor](https://github.com/gethrbr/harbor) - Local memory and guardrails shared by Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and OpenCode. Correct one agent and the others follow the same rule, block commands like `git push --force` in every agent, and find rule files that repeat or disagree.
+
+### Debugging & Replay
+
+Tools for reproducing and diagnosing agent runs after they fail:
+
+- [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) — Records a coding agent run at the process and socket boundary, then replays it offline with the network off and forks it from any checkpoint onto a different model. Captures the model API, shell exit codes and timing, MCP calls, and per-turn file changes without modifying the agent. Works with Claude Code, Codex CLI, opencode, the OpenAI Agents SDK, and the Vercel AI SDK. Apache-2.0.
 
 ### Usage Analytics & Cost Tracking
 
