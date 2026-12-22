@@ -28,6 +28,7 @@ This is a curated list of AI-powered developer tools. These tools leverage AI to
   - [Multi-Agent Orchestration](#multi-agent-orchestration)
   - [Sandboxing & Isolation](#sandboxing--isolation)
   - [Configuration & Context Management](#configuration--context-management)
+  - [MCP Access & Governance](#mcp-access--governance)
   - [Usage Analytics & Cost Tracking](#usage-analytics--cost-tracking)
 - [Specialized Tools](#specialized-tools)
   - [Git & Commit Helpers](#git--commit-helpers)
@@ -351,6 +352,12 @@ Tools that manage and sync AI agent configurations, rules, and context across ed
 - [SwarmVault](https://github.com/swarmclawai/swarmvault) - Local-first RAG knowledge vault and MCP server. Compiles raw sources (books, notes, transcripts, exports, datasets, slide decks, files, URLs, code) into a durable markdown wiki with a knowledge graph and a hybrid SQLite FTS plus embeddings index. The bundled MCP server (`npx -y @swarmvaultai/cli mcp`) gives Claude Code, Codex, OpenCode, and any MCP client page search, page reads, source listing, query, ingest, compile, and lint tools.
 - [GAAI Framework](https://github.com/Fr-e-d/GAAI-framework) — Drop-in governance layer for AI coding tools. Backlog-first delivery, cross-session memory, decision tracking, QA gates, and autonomous delivery daemon. Works with Claude Code, Cursor, Codex CLI, Gemini CLI, Windsurf. Markdown + YAML + bash.
 - [Harbor](https://github.com/gethrbr/harbor) - Local memory and guardrails shared by Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and OpenCode. Correct one agent and the others follow the same rule, block commands like `git push --force` in every agent, and find rule files that repeat or disagree.
+
+### MCP Access & Governance
+
+Tools for governing access to MCP servers and tools used by AI coding agents:
+
+- [Speakeasy](https://www.speakeasy.com/) — AI control plane that connects coding agents to approved MCP servers through a gateway, with identity-provider-based access, per-action security policies, and audit logs.
 
 ### Usage Analytics & Cost Tracking
 
