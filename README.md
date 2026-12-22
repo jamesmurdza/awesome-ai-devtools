@@ -365,6 +365,7 @@ Tools for monitoring token usage and API costs across AI providers:
 - [CostPilot](https://nova-labs.dev/cost-dashboard/analyze) — Free web-based Claude Code cost analyzer. Parses JSONL usage logs to show per-session token breakdown, cost tracking, and waste detection. Client-side processing, no data uploaded.
 - [WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) — Windows system tray app for monitoring Claude Code token usage in real time. Displays per-session token counts, costs, context window usage, and tool call breakdowns; fetches 5h/1w rate-limit data from the Anthropic API with optional statusLine bridge integration for live data without polling.
 - [CostGoat](https://costgoat.com) — Privacy-first menubar app for tracking AI agent quotas (Claude Code, Codex, Kimi, Z.ai) and LLM API costs (OpenAI, OpenRouter, Anthropic, ElevenLabs) in real-time. Also covers cloud spend and SaaS subscriptions.
+- [Sente LLM & MoR Cost Calculator](https://calc.sente.in) — Free zero-account web calculator for modeling monthly LLM API & AI agent token spend with prompt-caching hit rates across frontier models, alongside Stripe/Polar/Paddle/Lemon Squeezy net payout and live ECB FX / EU VAT calculators.
 
 ---
 
