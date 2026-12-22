@@ -292,6 +292,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) — Open-source scanner for AI agent and MCP server code that reports missing timeouts and retries, untyped tool parameters, agents with shell tools and no input guardrails, and tool grants wider than the agent's stated purpose, then applies the suggested fixes to source. Scanning is deterministic and fully local; output is human, JSON or SARIF 2.1.0 with CI exit codes that gate the build on a severity threshold. Apache-2.0.
 
 ---
 
@@ -326,6 +327,7 @@ Secure isolated environments for running AI coding agents with controlled access
 - [brood-box](https://github.com/stacklok/brood-box) — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control.
 - [Open Agent](https://github.com/Th0rgal/openagent) — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator.
+- [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) — Runs an agent tool in an isolated OpenShell sandbox, observes the network destinations it actually reaches, and generates a least-privilege OpenShell network policy draft from that evidence instead of a hand-written allow list. Static analysis also flags hardcoded credentials and missing timeouts with a fix for each. Apache-2.0.
 
 See [Awesome AI Sandboxes](https://github.com/jamesmurdza/awesome-ai-sandboxes).
 
@@ -351,6 +353,7 @@ Tools that manage and sync AI agent configurations, rules, and context across ed
 - [SwarmVault](https://github.com/swarmclawai/swarmvault) - Local-first RAG knowledge vault and MCP server. Compiles raw sources (books, notes, transcripts, exports, datasets, slide decks, files, URLs, code) into a durable markdown wiki with a knowledge graph and a hybrid SQLite FTS plus embeddings index. The bundled MCP server (`npx -y @swarmvaultai/cli mcp`) gives Claude Code, Codex, OpenCode, and any MCP client page search, page reads, source listing, query, ingest, compile, and lint tools.
 - [GAAI Framework](https://github.com/Fr-e-d/GAAI-framework) — Drop-in governance layer for AI coding tools. Backlog-first delivery, cross-session memory, decision tracking, QA gates, and autonomous delivery daemon. Works with Claude Code, Cursor, Codex CLI, Gemini CLI, Windsurf. Markdown + YAML + bash.
 - [Harbor](https://github.com/gethrbr/harbor) - Local memory and guardrails shared by Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and OpenCode. Correct one agent and the others follow the same rule, block commands like `git push --force` in every agent, and find rule files that repeat or disagree.
+- [Agent Reliability Skills](https://github.com/trustabl/agent-reliability-skills) — MCP server that writes a repository-specific pre-coding SKILL.md for coding agents. It reads the repo's dependency manifests (package.json, pyproject.toml, requirements.txt, go.mod), detects which agent SDKs it uses, and builds the skill from the reliability rules for exactly those SDKs, so the agent applies them while writing code. Covers Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangChain/LangGraph, CrewAI, Pydantic AI, Vercel AI SDK and AutoGen. Apache-2.0.
 
 ### Usage Analytics & Cost Tracking
 
