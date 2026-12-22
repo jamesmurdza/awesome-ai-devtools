@@ -326,6 +326,7 @@ Secure isolated environments for running AI coding agents with controlled access
 - [brood-box](https://github.com/stacklok/brood-box) — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control.
 - [Open Agent](https://github.com/Th0rgal/openagent) — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator.
+- [Extra Inbox Guard](https://github.com/bgdnkor/extra-inbox-guard) — Prompt-injection firewall and content sanitizer for autonomous AI agents that scans emails, web pages, and READMEs for hidden directives, wallet-swap attempts, and secret exfiltration over REST, x402, and MCP. MIT.
 
 See [Awesome AI Sandboxes](https://github.com/jamesmurdza/awesome-ai-sandboxes).
 
