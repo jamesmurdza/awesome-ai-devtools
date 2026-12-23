@@ -351,6 +351,7 @@ Tools that manage and sync AI agent configurations, rules, and context across ed
 - [SwarmVault](https://github.com/swarmclawai/swarmvault) - Local-first RAG knowledge vault and MCP server. Compiles raw sources (books, notes, transcripts, exports, datasets, slide decks, files, URLs, code) into a durable markdown wiki with a knowledge graph and a hybrid SQLite FTS plus embeddings index. The bundled MCP server (`npx -y @swarmvaultai/cli mcp`) gives Claude Code, Codex, OpenCode, and any MCP client page search, page reads, source listing, query, ingest, compile, and lint tools.
 - [GAAI Framework](https://github.com/Fr-e-d/GAAI-framework) — Drop-in governance layer for AI coding tools. Backlog-first delivery, cross-session memory, decision tracking, QA gates, and autonomous delivery daemon. Works with Claude Code, Cursor, Codex CLI, Gemini CLI, Windsurf. Markdown + YAML + bash.
 - [Harbor](https://github.com/gethrbr/harbor) - Local memory and guardrails shared by Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and OpenCode. Correct one agent and the others follow the same rule, block commands like `git push --force` in every agent, and find rule files that repeat or disagree.
+- [Prowess](https://prowess.fabwaseem.com) — Open-source desktop app and CLI that manages the skills, MCP servers, and plugins of 30 AI coding agents, including Claude Code, Codex, GitHub Copilot, and Cursor. Adds a skill or MCP server to several agents at once, previews the files that change, and can undo it.
 
 ### Usage Analytics & Cost Tracking
 
