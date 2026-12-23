@@ -382,6 +382,7 @@ Tools that generate commit messages and PR descriptions from diffs:
 
 Tools that auto-generate documentation, diagrams, and changelogs from source code:
 
+- [Archify](https://github.com/tt-a1i/archify) — Open-source (Apache-2.0) interactive & editable architecture diagram engine and agent skill for Claude Code, Codex, Cursor, and more. Generates deterministic SVG/HTML across 10 diagram types with offline Shift+E Direct Edit, `.excalidraw` export, zero-upload local codebase analysis, and CI drift checks.
 - [DiagramGPT](https://www.eraser.io/diagramgpt) — Free AI web app that generates flowcharts, ER diagrams, cloud architecture, and sequence diagrams from text or code.
 - [DocuPilot](https://docupilot-alpha.vercel.app) — GitHub App that auto-updates README, CHANGELOG, and API docs on every push using AI.
 - [DocuWriter.ai](https://www.docuwriter.ai/) — AI-powered web app to generate automated Code & API documentation from your source code files.
