@@ -116,6 +116,8 @@ Autonomous CLI agents that generate code, execute shell commands, and manage mul
 - [Nanocoder](https://github.com/Nano-Collective/nanocoder) — Local-first, open-source terminal coding agent built by a community collective. Bring your own model (Ollama, OpenRouter, or any OpenAI-compatible API) and keep your code on your machine. Native tool calling with XML fallback, MCP support, and file-based custom commands and tools.
 - [Ruvo Coder](https://github.com/nri99/ruvo#ruvo-coder) — Open-source terminal coding agent (`asc`) that runs on local llama.cpp models on your own GPU. Checks its own work after every edit, keeps a visible to-do list, shows exactly what a command will run before you approve it, and has server-enforced permission modes and `/rewind` checkpoints.
 - [Empryo](https://empryo.com/) - Coding agent for the terminal, desktop and CI. Maps the repository, edits code by symbol through AST and LSP, then runs the project's typecheck, lint and tests. Works with any model or a subscription you already pay for.
+- [Runesmith](https://github.com/Veristria/runesmith) - Open-source (Apache-2.0), zero-dependency Python agent that wraps the model you already have (free Google AI Studio or NVIDIA tiers, Anthropic, OpenAI, or local Ollama/LM Studio). Plans milestones, writes the code step by step, and checks each step against plain-language acceptance checks on a throwaway copy before anything is applied.
+
 
 ### CLI Utilities
 
