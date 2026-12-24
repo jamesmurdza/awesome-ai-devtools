@@ -246,6 +246,7 @@ Native apps for AI-powered coding, terminal enhancement, and agent orchestration
 - [Orbtile](https://orbtile.com) - Status pad for Claude Code, Codex, ZCode, Antigravity, and Kimi Code on a Mac, Windows PC, iPhone, Android phone, Logitech MX Creative Keypad, or Elgato Stream Deck MK.2 (other Stream Deck models are experimental).
 
 ---
+- [ZTAPI Workbench](https://ztapi.vip/client) — Windows desktop AI coding workspace for planning, implementation and independent multi-model review. Public beta; model usage billed separately.
 
 ## Automated Workflows
 
