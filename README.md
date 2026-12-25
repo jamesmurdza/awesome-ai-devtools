@@ -116,6 +116,7 @@ Autonomous CLI agents that generate code, execute shell commands, and manage mul
 - [Nanocoder](https://github.com/Nano-Collective/nanocoder) — Local-first, open-source terminal coding agent built by a community collective. Bring your own model (Ollama, OpenRouter, or any OpenAI-compatible API) and keep your code on your machine. Native tool calling with XML fallback, MCP support, and file-based custom commands and tools.
 - [Ruvo Coder](https://github.com/nri99/ruvo#ruvo-coder) — Open-source terminal coding agent (`asc`) that runs on local llama.cpp models on your own GPU. Checks its own work after every edit, keeps a visible to-do list, shows exactly what a command will run before you approve it, and has server-enforced permission modes and `/rewind` checkpoints.
 - [Empryo](https://empryo.com/) - Coding agent for the terminal, desktop and CI. Maps the repository, edits code by symbol through AST and LSP, then runs the project's typecheck, lint and tests. Works with any model or a subscription you already pay for.
+- [Omi CLI](https://cli.builditomi.com) — AI engineer for the terminal, with a desktop app and a VS Code extension. Plans before it edits, shows every change as a diff, runs your tests and repairs failures, splits work across agents in separate Git worktrees, and checks the app in a real browser. Free plan.
 
 ### CLI Utilities
 
@@ -161,6 +162,7 @@ Platforms that scaffold and deploy full-stack applications from natural language
 - [Fastshot](https://fastshot.ai/) — AI driven no-code platform for building and deploying mobile apps.
 - [Blink](https://blink.new) — AI app builder that turns prompts into full-stack web apps and native iOS/Android apps (Expo, React Native), with built-in database, auth, file storage and hosting, plus two-way GitHub sync.
 - [Greta.sh](https://www.greta.sh/) — AI app builder that turns a chat prompt into a full-stack web app with user accounts, a database and file uploads, and deploys it in one click.
+- [Omi Build](https://build.builditomi.com) — AI app builder that turns a plain-language request into a full-stack web app with a database, sign-in, payments and hosting. Saves every version, and the code can be downloaded or synced to GitHub. Free plan.
 
 ### UI Generators
 
