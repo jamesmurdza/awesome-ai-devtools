@@ -224,6 +224,7 @@ Web utilities for quick code generation, language translation, and regex creatio
 - [RegexAI](https://regexai-six.vercel.app/) — Generates working regular expressions from plain English descriptions with explanations. Supports multiple regex flavors.
 
 ---
+- [Sculta Studio & Cloud MCP](https://sculta.org/guides/sculta-mcp-setup/) — Browser pure-Rust WebAssembly parametric 3D CAD workbench and remote Streamable HTTP MCP server (`https://sculta.org/mcp`) enabling AI coding agents to generate watertight STL/STEP/3MF/GLB 3D parts.
 
 ## Desktop & Mobile Applications
 
