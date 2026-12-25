@@ -273,6 +273,7 @@ Integrations that automatically review pull requests and suggest code fixes:
 - [Grit](https://app.grit.io) — GitHub-integrated agent for automating maintenance tasks and other development work.
 - [PR Triage](https://pr-triage-web.vercel.app) — Open source PR evaluation tool that scores pull requests on six quality dimensions with diff evidence. BYOK, MIT licensed.
 - [SuperDiffs](https://www.superdiffs.com/) — GitHub App that reviews pull requests and comments only when it can name how the code fails, after a second AI pass checks the finding. Free for open source.
+- [fusen](https://getfusen.dev) — Human review for the HTML reports, plans and mockups coding agents write. Click anything on the page to comment, and the Claude Code, Codex, OpenCode or Pi session that wrote it fixes the file. Teammates can comment through a shared link. Open source (MIT).
 
 ### CI/CD & Testing Automation
 
