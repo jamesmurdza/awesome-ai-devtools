@@ -224,6 +224,7 @@ Web utilities for quick code generation, language translation, and regex creatio
 - [RegexAI](https://regexai-six.vercel.app/) — Generates working regular expressions from plain English descriptions with explanations. Supports multiple regex flavors.
 
 ---
+- [Duomika](https://duomika.com) — Open, 100% ad-free AI interactive web lab hosting 295+ single-file HTML5 games, interactive toys, simulators, and 30+ offline developer micro-apps with a Streamable HTTP Remote MCP server (`https://duomika.com/api/mcp`) for one-prompt publishing and in-place patching.
 
 ## Desktop & Mobile Applications
 
