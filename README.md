@@ -185,6 +185,7 @@ Autonomous AI agents that work on existing codebases to fix bugs, refactor code,
 - [Factory](https://www.factory.ai/) — Agent-native software development platform with "Droids" that work across IDE, terminal, CLI, Slack/Teams, and CI/CD. Handles refactors, incident response, and migrations.
 - [Jules](https://jules.google.com/) — Google's asynchronous AI coding agent that integrates with GitHub. Handles bug fixes, code changes, and multi-file tasks autonomously in the background, creating pull requests for review.
 - [Potpie](https://potpie.ai) — Open source AI agents for codebase Q&A, testing, debugging, and system design.
+- [Duskora](https://duskora.ai/) — Pipeline of AI coding agents that turns Linear and Jira tickets into GitHub pull requests. Separate agents plan, build, review, and QA each change, with per-ticket budgets and human approval before deploy by default.
 
 ### Codebase Intelligence
 
