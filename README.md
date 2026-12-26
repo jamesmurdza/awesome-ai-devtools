@@ -318,6 +318,7 @@ Platforms for running multiple AI coding agents in parallel with workspace isola
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Shared MCP coordination rooms and local desktop hub for running Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and Hermes in parallel across repositories. Supports Streamable HTTP MCP, local stdio (`agentschat-mcp`), `@mention` and `/loop` wakeups, and read-only public room discovery before claim.
 - [PzzaCode](https://github.com/pzzaworks/pzza-code) — Open-source macOS app that runs Claude Code, Codex, Gemini CLI, OpenCode and 25 more coding agent CLIs in a grid of tmux-backed terminals, with git worktree tasks, Best of N races that land as a PR or merge, an approvals inbox, diff review and remote devices over SSH.
 - [Goodboy](https://goodboy-ai.dev/) — Open source (MIT) desktop app for macOS and Linux that runs Claude Code, Codex, Cursor, Gemini and local models side by side, one git worktree per agent. A Lead agent splits the goal into steps and picks a light or heavy model for each; nothing is pushed until you say so.
+- [superlite](https://github.com/iha2/superlite) — Open-source Claude Code plugin that turns one approved plan into parallel subagent tasks on routed models, with code review and a final review before merge.
 
 ### Sandboxing & Isolation
 
@@ -327,6 +328,7 @@ Secure isolated environments for running AI coding agents with controlled access
 - [Orb](https://github.com/Th0rgal/orb) — Self-hosted platform (formerly Open Agent) for connecting subscriptions, API keys, and local hardware to orchestrate AI agent harnesses across machines, with isolated workspaces and desktop/Android clients.
 - [Open Agent](https://github.com/Th0rgal/openagent) — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator.
+- [superlite cloud](https://github.com/iha2/superlite-cloud) — Self-hosted server that runs Claude Code, Codex, Gemini CLI or Cursor tasks in per-task containers, with REST and MCP APIs, and returns each result as a git branch.
 
 See [Awesome AI Sandboxes](https://github.com/jamesmurdza/awesome-ai-sandboxes).
 
