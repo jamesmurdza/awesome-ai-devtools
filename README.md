@@ -273,6 +273,7 @@ Integrations that automatically review pull requests and suggest code fixes:
 - [Grit](https://app.grit.io) — GitHub-integrated agent for automating maintenance tasks and other development work.
 - [PR Triage](https://pr-triage-web.vercel.app) — Open source PR evaluation tool that scores pull requests on six quality dimensions with diff evidence. BYOK, MIT licensed.
 - [SuperDiffs](https://www.superdiffs.com/) — GitHub App that reviews pull requests and comments only when it can name how the code fails, after a second AI pass checks the finding. Free for open source.
+- [Enhanciar](https://enhanciar.in/) — AI pull-request review with your whole codebase as context. Paid.
 
 ### CI/CD & Testing Automation
 
