@@ -318,6 +318,7 @@ Platforms for running multiple AI coding agents in parallel with workspace isola
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Shared MCP coordination rooms and local desktop hub for running Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and Hermes in parallel across repositories. Supports Streamable HTTP MCP, local stdio (`agentschat-mcp`), `@mention` and `/loop` wakeups, and read-only public room discovery before claim. Apache-2.0.
 - [PzzaCode](https://github.com/pzzaworks/pzza-code) — Open-source macOS app that runs Claude Code, Codex, Gemini CLI, OpenCode and 25 more coding agent CLIs in a grid of tmux-backed terminals, with git worktree tasks, Best of N races that land as a PR or merge, an approvals inbox, diff review and remote devices over SSH.
 - [Goodboy](https://goodboy-ai.dev/) — Open source (MIT) desktop app for macOS and Linux that runs Claude Code, Codex, Cursor, Gemini and local models side by side, one git worktree per agent. A Lead agent splits the goal into steps and picks a light or heavy model for each; nothing is pushed until you say so.
+- [Caprock](https://github.com/dspv/caprock) — Open-source desktop app for macOS, Windows, and Linux that shows Claude Code, Codex, and OpenCode sessions from your linked computers in one window, including the ones started in your own terminal. Marks the agent that is waiting, takes the answer from the app or a phone, and shows cost per session, repository, and pull request.
 
 ### Sandboxing & Isolation
 
