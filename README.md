@@ -132,6 +132,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [Octomind](https://github.com/muvon/octomind) — Session-based AI development assistant with MCP support, 7 LLM providers, and extensible architecture. Features plan-first workflow, semantic code search, and persistent memory.
 - [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU.
 - [Agent Tree](https://github.com/MikeGT4/agent-tree) - Terminal side pane for Claude Code that shows every sub-agent as a live tree with context use, tokens and cost per agent, lets you stop or redirect running agents, and can hand simple tasks to a local model (Ollama, LM Studio).
+- [cli-relay](https://github.com/cjs2005629611-sys/cli-relay) — Universal zero-token handoff wrapper (ConPTY/PTY) for Codex CLI, Google Antigravity CLI, Claude Code, Gemini CLI, OpenCode, Aider, Copilot, and custom CLIs. Generates isolated desktop shortcuts, emits non-blocking ≤10% quota alerts, and on HTTP 429 or `Ctrl+]` packs complete git diffs + 11-class redacted logs outside your repo so you can pick any other CLI to continue in the same folder. MIT.
 
 ---
 
