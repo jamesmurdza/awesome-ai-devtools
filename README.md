@@ -91,6 +91,7 @@ Plugins that add AI-powered completion, chat, and refactoring to existing code e
 - [Blueprint](https://marketplace.visualstudio.com/items?itemName=Imbue.imbue-blueprint) — Open-source planning copilot for coding agents. Asks multiple-choice questions about your task, then generates a markdown plan any coding agent can execute. Extensions for VS Code, Cursor, and Windsurf.
 
 ---
+- [Stealthified](https://github.com/BernathYoni/stealthified-vscode) — Open-source VS Code & Cursor extension + [MCP server](https://stealthified.com/ai-humanizer-mcp) for running live GPTZero AI detection and 13-language text humanization on Markdown and documentation.
 
 ## Terminal
 
