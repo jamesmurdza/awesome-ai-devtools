@@ -133,6 +133,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [agent-monitor](https://github.com/danielfnfaria/agent-monitor_rust) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU.
 - [Agent Tree](https://github.com/MikeGT4/agent-tree) - Terminal side pane for Claude Code that shows every sub-agent as a live tree with context use, tokens and cost per agent, lets you stop or redirect running agents, and can hand simple tasks to a local model (Ollama, LM Studio).
 
+- [PopNow CLI](https://github.com/popnow-ai/popnow-cli) — Open-source Node.js CLI (`@popnow/cli`) for generating AI video, images, music, and speech from terminals or CI with Kling, Seedance, Wan, Nano Banana, Flux, and Suno, with pre-run USD quotes and automatic refunds on failed tasks.
 ---
 
 ## Web-Based Tools
