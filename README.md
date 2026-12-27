@@ -327,6 +327,7 @@ Secure isolated environments for running AI coding agents with controlled access
 - [Orb](https://github.com/Th0rgal/orb) — Self-hosted platform (formerly Open Agent) for connecting subscriptions, API keys, and local hardware to orchestrate AI agent harnesses across machines, with isolated workspaces and desktop/Android clients.
 - [Open Agent](https://github.com/Th0rgal/openagent) — Self-hosted control plane for Claude Code with isolated container workspaces and real-time mission streaming.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator.
+- [Olivares AI](https://github.com/olivaresai/olivares) — Self-hosted Linux server that runs Claude Code, Codex, and OpenCode in kernel-confined sessions (namespaces, Landlock, seccomp), with a browser console, approvals, and a signed audit record.
 
 See [Awesome AI Sandboxes](https://github.com/jamesmurdza/awesome-ai-sandboxes).
 
