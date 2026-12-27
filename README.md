@@ -156,6 +156,7 @@ Platforms that scaffold and deploy full-stack applications from natural language
 - [Make Real](https://makereal.tldraw.com/) — Online canvas that can be used to generate HTML/JavaScript apps.
 - [Glowbom](https://glowbom.com/) — Generate apps with AI and export to multiple platforms.
 - [VULK](https://vulk.dev) — AI app builder that generates full-stack React + PostgreSQL apps, Flutter mobile, Three.js games and Shopify themes from natural language. Live preview in Firecracker microVMs, BYOM with 16+ models, EU-hosted with full source code export.
+- [Seele AI](https://www.seeles.ai/) — Generates 2D and 3D game code and assets from prompts, with in-browser playtesting and web publishing.
 - [Taskade Genesis](https://www.taskade.com/create) — AI-powered platform for building custom AI agents, workflows, and apps using natural language. Automatic model routing, or your own OpenAI, Anthropic or Google key on Pro and up, open-source MCP server.
 - [Berrry](https://berrry.app) — Twitter app generator that transforms social media posts into functional web applications. Turn tweets and Reddit content into complete apps with unique subdomains.
 - [Fastshot](https://fastshot.ai/) — AI driven no-code platform for building and deploying mobile apps.
