@@ -292,6 +292,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) — Zero-dependency MIT Node.js v24 observability harness and deterministic reliability benchmark reproducing 5 silent AI agent failure modes (retry loops, context overflow, malformed tool JSON, orphaned spans, prompt-injection hijacks) with Sentry `gen_ai.*` / OpenTelemetry OTLP traces and 5 runtime guards.
 
 ---
 
