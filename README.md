@@ -297,6 +297,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 
 ## Agent Infrastructure
 
+- [AetherComputee](https://aethercomputee.com) - Free OpenAI & Anthropic-compatible AI API gateway (`https://api.aethercomputee.com/v1`) offering 5M free tokens/day (50M/month, no credit card) across `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, and `claude-fable-5.2` (20 req/day).
 ### Multi-Agent Orchestration
 
 Platforms for running multiple AI coding agents in parallel with workspace isolation:
