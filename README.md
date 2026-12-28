@@ -292,6 +292,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [MiniPerf](https://github.com/MaxoPerf/miniperf) — Open-source CLI for deterministic AI tests of APIs, browsers and load, written in plain English and YAML. Browser steps compile to a lock file you review, and CI replays it.
 
 ---
 
