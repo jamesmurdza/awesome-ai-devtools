@@ -134,6 +134,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [Agent Tree](https://github.com/MikeGT4/agent-tree) - Terminal side pane for Claude Code that shows every sub-agent as a live tree with context use, tokens and cost per agent, lets you stop or redirect running agents, and can hand simple tasks to a local model (Ollama, LM Studio).
 
 ---
+- [Free Model Aggregator](https://github.com/AryanPatelx/free-model-aggregator) — MIT-licensed Node.js 24 CLI and library for offline AI chat format conversion across OpenAI, Anthropic, and Gemini schemas, model capability comparison, and live text routing through Ollama or OpenRouter with explicit failover.
 
 ## Web-Based Tools
 
