@@ -365,6 +365,7 @@ Tools for monitoring token usage and API costs across AI providers:
 - [CostPilot](https://nova-labs.dev/cost-dashboard/analyze) — Free web-based Claude Code cost analyzer. Parses JSONL usage logs to show per-session token breakdown, cost tracking, and waste detection. Client-side processing, no data uploaded.
 - [WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) — Windows system tray app for monitoring Claude Code token usage in real time. Displays per-session token counts, costs, context window usage, and tool call breakdowns; fetches 5h/1w rate-limit data from the Anthropic API with optional statusLine bridge integration for live data without polling.
 - [CostGoat](https://costgoat.com) — Privacy-first menubar app for tracking AI agent quotas (Claude Code, Codex, Kimi, Z.ai) and LLM API costs (OpenAI, OpenRouter, Anthropic, ElevenLabs) in real-time. Also covers cloud spend and SaaS subscriptions.
+- [PuffinWatch](https://puffinwatch.bytepuffin.com) — Dashboard for the cost and plan limits of AI coding tools (Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Antigravity, OpenCode, Windsurf). Shows spend per tool and model, plus spend per person for teams. The CLI that runs on your computer is [open source](https://github.com/Georgesarkis/puffinwatch-engine) (Apache-2.0) and uploads token counts, never prompts or code.
 
 ---
 
