@@ -119,6 +119,8 @@ Autonomous CLI agents that generate code, execute shell commands, and manage mul
 
 ### CLI Utilities
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) — Open-source local CLI and MCP server for AI-assisted development hygiene. Scans for secrets, intercepts destructive commands, and runs quality/test gates before code ships. Node.js 20+, no API key.
+
 Lightweight command-line tools for AI-assisted commits, shell translation, and workflow automation:
 
 - [models](https://github.com/reyamira/models) — A TUI for browsing AI models, benchmarks from Artificial Analysis, and coding agents with GitHub integration. Built with Rust and Ratatui.
