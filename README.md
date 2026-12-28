@@ -386,6 +386,7 @@ Tools that auto-generate documentation, diagrams, and changelogs from source cod
 - [DocuPilot](https://docupilot-alpha.vercel.app) — GitHub App that auto-updates README, CHANGELOG, and API docs on every push using AI.
 - [DocuWriter.ai](https://www.docuwriter.ai/) — AI-powered web app to generate automated Code & API documentation from your source code files.
 - [EkLine](https://ekline.io/) — AI-powered documentation tool with quality checks, style guide enforcement, and automatic doc generation.
+- [RepoLens](https://github.com/CHAPIBUNNY/repolens) - Open-source CLI, GitHub Action, MCP server, and VS Code extension that scans repositories and generates living architecture docs and dependency graphs on every push, with optional AI-written summaries for Notion, Confluence, GitHub Wiki, Obsidian, or Markdown.
 
 ---
 
