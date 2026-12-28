@@ -135,6 +135,8 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 
 ---
 
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) for AI coding agents: checks 16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/page structure locally with zero API key.
+
 ## Web-Based Tools
 
 ### App Builders
