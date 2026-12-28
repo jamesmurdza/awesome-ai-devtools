@@ -272,6 +272,7 @@ Integrations that automatically review pull requests and suggest code fixes:
 - [CodeHawk](https://codehawk.crossgen-ai.com) — GitHub App that installs in seconds and reviews pull requests automatically, posting inline comments on bugs, security vulnerabilities, and logic errors.
 - [Grit](https://app.grit.io) — GitHub-integrated agent for automating maintenance tasks and other development work.
 - [PR Triage](https://pr-triage-web.vercel.app) — Open source PR evaluation tool that scores pull requests on six quality dimensions with diff evidence. BYOK, MIT licensed.
+- [57blocks Security Plugin](https://github.com/57blocks/ai-security-audit) — Open-source security plugin for Claude Code, Codex and Cursor. Reviews the current diff for security issues before a commit or PR, and runs full-project audits that re-check each P0/P1 finding adversarially and write P0–P3 reports for web apps, smart contracts, LLM apps and mobile. Apache-2.0.
 - [SuperDiffs](https://www.superdiffs.com/) — GitHub App that reviews pull requests and comments only when it can name how the code fails, after a second AI pass checks the finding. Free for open source.
 
 ### CI/CD & Testing Automation
