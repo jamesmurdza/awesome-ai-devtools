@@ -292,6 +292,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [contract-guard](https://github.com/chaladshop/contract-guard) — Open-source (MIT) runtime contract verifier and static AST/git-diff anti-cheat CI gate for AI coding agents (Claude Code, Cursor, Codex). Detects reward-hacking diffs (assert True, deleted edge-case tests, skipped tests), outputs SARIF 2.1.0, and includes a zero-dependency Python CLI and 4-tool stdio MCP server.
 
 ---
 
