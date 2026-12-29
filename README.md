@@ -221,6 +221,7 @@ Web utilities for quick code generation, language translation, and regex creatio
 - [JSONFix](https://jsonfix-lake.vercel.app/) — AI-powered JSON repair tool that instantly fixes malformed JSON with missing quotes, trailing commas, and syntax errors.
 - [CronAI](https://cronai-nu.vercel.app/) — Converts plain English schedule descriptions into correct cron expressions using AI.
 - [RegexAI](https://regexai-six.vercel.app/) — Generates working regular expressions from plain English descriptions with explanations. Supports multiple regex flavors.
+- [PlusDodo Payment & Quota Checker](https://plusdodo.com/tools/chatgpt-payment-checker) — Free, no-login browser diagnostic tool for OpenAI, Anthropic, and Google AI subscription payment errors (OR_PMCR_58, Stripe declines, 3DS/AVS) and Codex/Claude quota resets.
 
 ---
 
