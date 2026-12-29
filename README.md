@@ -323,6 +323,7 @@ Platforms for running multiple AI coding agents in parallel with workspace isola
 Secure isolated environments for running AI coding agents with controlled access:
 
 - [brood-box](https://github.com/stacklok/brood-box) — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control.
+- [LibreSBX](https://github.com/lirazsiri/libresbx) - Run Codex, Claude Code or OpenCode in a local Linux microVM and review the agent’s commits on a separate Git branch.
 - [Orb](https://github.com/Th0rgal/orb) — Self-hosted platform (formerly Open Agent) for connecting subscriptions, API keys, and local hardware to orchestrate AI agent harnesses across machines, with isolated workspaces and desktop/Android clients.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator.
 
