@@ -322,6 +322,7 @@ Platforms for running multiple AI coding agents in parallel with workspace isola
 
 Secure isolated environments for running AI coding agents with controlled access:
 
+- [ChronoVM](https://chronovm.com) — Live Linux 6.12 KVM microVMs built for parallel coding agent swarms with ~2.75 ms 4-vCPU SMP RAM+disk forks, 50 ms 3-way Merkle merge, live zero-reboot CPU/RAM scaling, Tier-0 Wasm isolates, `$0/hr` HITL freeze, and a remote MCP server.
 - [brood-box](https://github.com/stacklok/brood-box) — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control.
 - [Orb](https://github.com/Th0rgal/orb) — Self-hosted platform (formerly Open Agent) for connecting subscriptions, API keys, and local hardware to orchestrate AI agent harnesses across machines, with isolated workspaces and desktop/Android clients.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator.
