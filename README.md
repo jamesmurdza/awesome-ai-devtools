@@ -213,6 +213,7 @@ Tools that generate, explain, and optimize SQL queries from natural language:
 
 Web utilities for quick code generation, language translation, and regex creation:
 
+- **[RankInPublic](https://rankinpublic.xyz)** - Zero-auth product launch directory (DR 55) with keyless REST API and Streamable HTTP MCP (`https://rankinpublic.xyz/api/mcp`) for AI agents.
 - [CodePal](https://codepal.ai/) — A web tool for quickly generating or refactoring code.
 - [AI Code Convert](https://aicodeconvert.com/) — A web tool for translating code between programming languages.
 - [AutoRegex](https://www.autoregex.xyz/) — Generate regular expressions from plain English using AI.
