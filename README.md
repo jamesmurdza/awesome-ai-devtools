@@ -49,7 +49,7 @@ Full development environments with AI for code generation, chat, and debugging:
 - [Google Antigravity](https://antigravity.google/) — An agent-first IDE that orchestrates autonomous AI agents to plan, execute, and verify complex coding tasks with deep browser integration.
 - [trae](https://www.trae.ai/) — Adaptive AI IDE with chat and code generation.
 - [Theia IDE](https://theia-ide.org/) — Open-source, vendor-neutral AI-native IDE (web and desktop) with chat, coding agents, code completion, MCP and Agent Skills. Bring your own key for any LLM, including local models. Built on [Theia AI](https://theia-ide.org/theia-ai/), an open-source AI harness platform for building custom AI-native tools and IDEs.
-- [UI Pilot](https://ui-pilot.com/) — Chat-based AI code editor that creates forms using Material UI, using GPT-4.
+- [UI Pilot](https://ui-pilot.com/) — Chat-based AI code editor that creates forms using Material UI.
 - [GitWit](https://gitwit.dev/) — Web-based editor for building ReactJS applications with AI.
 - [OneCompiler](https://onecompiler.com/) — A free AI Powered online compiler supporting over 70 languages, including Java, Python, MySQL, C++, and HTML, for writing, running, and sharing code.
 - [BuilderStudio](https://builderstudio.dev) - Native macOS agentic coding workspace from WunderCorp for secure local/cloud AI development, reusable Skills and Pathways, MCP integrations, Hermes-powered container-only execution, Agentic Swarms for parallel specialized agents, app previews, terminal workflows, packaging/deployment, and flexible routing across 380+ AI models.
@@ -256,7 +256,6 @@ Integrations that automatically review pull requests and suggest code fixes:
 - [PR-Agent](https://github.com/The-PR-Agent/pr-agent) — Open source tool for automated code reviews across GitHub, GitLab, Bitbucket, and Azure DevOps. Originally built by Qodo (formerly Codium); now a community-maintained project independent of Qodo's commercial offering.
 - [Greptile](https://greptile.com/code-review-bot) — AI bot that reviews PRs in GitHub/GitLab with full context of the codebase.
 - [Macroscope](https://macroscope.com/code-review) - AI-powered code review for GitHub that uses ASTs to build a graph-based representation of your codebase & pulls context from your issue management systems.
-- [Codegen](https://www.codegen.com/) — GPT-4 based PR agent for enterprise codebases.
 - [PR Explainer Bot](https://pr-explainer-bot.web.app/) — A GitHub integration that adds explanatory text to newly created PRs.
 - [Goast](https://goast.ai/) — A hosted tool that ingests your error logs and suggests fixes.
 - [Corgea](https://corgea.com/) — A GitHub integration that finds and fixes vulnerable code.
