@@ -380,6 +380,7 @@ Tools that generate commit messages and PR descriptions from diffs:
 
 Tools that auto-generate documentation, diagrams, and changelogs from source code:
 
+- [AgentPulse Office MCP](https://github.com/lang-d/agentpulse-office-mcp) — Zero-dependency local Node.js MCP server that lets AI coding agents generate native editable PowerPoint (.pptx), safe Excel (.xlsx), Word (.docx) with OMML math, OpenAPI docs, SQL/Prisma data dictionaries, and TypeScript/Zod field specs without Python or Docker.
 - [DiagramGPT](https://www.eraser.io/diagramgpt) — Free AI web app that generates flowcharts, ER diagrams, cloud architecture, and sequence diagrams from text or code.
 - [DocuPilot](https://docupilot-alpha.vercel.app) — GitHub App that auto-updates README, CHANGELOG, and API docs on every push using AI.
 - [DocuWriter.ai](https://www.docuwriter.ai/) — AI-powered web app to generate automated Code & API documentation from your source code files.
