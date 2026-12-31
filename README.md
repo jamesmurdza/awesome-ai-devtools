@@ -177,6 +177,7 @@ Tools that generate components, mockups, and frontend code from text prompts or 
 - [Frontly](https://fronty.com/) — Converts uploaded images to HTML/CSS code.
 - [CSS Picker](https://csspicker.dev/) — Copy UI from Existing Design and Iterate with AI, support Copy CSS from website (by [CSS Picker Extension](https://chromewebstore.google.com/detail/csspicker-copy-css-from-w/laooinkgdapbcbjchpmihliljfnakkdh)), image to code and text to UI.
 - [Frontman](https://frontman.sh/) — Open-source AI coding agent that lives in your browser. Click any element, describe changes in plain English, get real code edits with hot reload. Supports Next.js, Vite (React, Vue, Svelte), and Astro.
+- [ScreenBench](https://screenbench.dev/en/) — Local-first UI design system library (111 multi-screen kits across Mobile, SaaS, 3D Web, and Game UI), 88 zero-dependency CSS/WebGL2 micro-motions, and a 21-tool MCP visual workbench with press-C click-to-annotate DOM feedback and editable Figma export for Claude Code, Cursor, and Codex. ([GitHub](https://github.com/xintu1314/screenbench))
 
 ### Coding Agents
 
