@@ -132,6 +132,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [Octomind](https://github.com/muvon/octomind) — Session-based AI development assistant with MCP support, 7 LLM providers, and extensible architecture. Features plan-first workflow, semantic code search, and persistent memory.
 - [agent-manager](https://github.com/danielfnfaria/agent-manager) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU.
 - [Agent Tree](https://github.com/MikeGT4/agent-tree) - Terminal side pane for Claude Code that shows every sub-agent as a live tree with context use, tokens and cost per agent, lets you stop or redirect running agents, and can hand simple tasks to a local model (Ollama, LM Studio).
+- [delegate-and-verify](https://github.com/mohamedzhioua/delegate-and-verify) — CLI and agent skill that gives one coding task to Codex, Claude Code or another coding agent CLI, compares the files before and after, runs your checks, and prints one verdict with an exit code.
 
 ---
 
