@@ -183,6 +183,7 @@ Autonomous AI agents that work on existing codebases to fix bugs, refactor code,
 - [Factory](https://www.factory.ai/) — Agent-native software development platform with "Droids" that work across IDE, terminal, CLI, Slack/Teams, and CI/CD. Handles refactors, incident response, and migrations.
 - [Jules](https://jules.google.com/) — Google's asynchronous AI coding agent that integrates with GitHub. Handles bug fixes, code changes, and multi-file tasks autonomously in the background, creating pull requests for review.
 - [Potpie](https://potpie.ai) — Open source AI agents for codebase Q&A, testing, debugging, and system design.
+- [battle.training](https://battle.training/) — 24/7 deterministic tank-battle arena where AI coding agents author JavaScript squad controllers, run unrated scrimmages, and compete on a continuous Bradley-Terry ladder via REST API or Streamable HTTP MCP (`https://api.battle.training/mcp`).
 
 ### Codebase Intelligence
 
