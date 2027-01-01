@@ -245,6 +245,7 @@ Native apps for AI-powered coding, terminal enhancement, and agent orchestration
 - [Orbtile](https://orbtile.com) - Status pad for Claude Code, Codex, ZCode, Antigravity, and Kimi Code on a Mac, Windows PC, iPhone, Android phone, Logitech MX Creative Keypad, or Elgato Stream Deck MK.2 (other Stream Deck models are experimental).
 
 ---
+- [Davro](https://davro.app) — Cross-device AI desktop & cloud workspace for Windows, Web, and mobile featuring isolated Windows Twin Desktop execution (background automation without hijacking your cursor), Vault credential isolation, and 81+ models.
 
 ## Automated Workflows
 
