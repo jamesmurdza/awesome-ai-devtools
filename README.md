@@ -383,6 +383,7 @@ Tools that auto-generate documentation, diagrams, and changelogs from source cod
 - [DocuPilot](https://docupilot-alpha.vercel.app) — GitHub App that auto-updates README, CHANGELOG, and API docs on every push using AI.
 - [DocuWriter.ai](https://www.docuwriter.ai/) — AI-powered web app to generate automated Code & API documentation from your source code files.
 - [EkLine](https://ekline.io/) — AI-powered documentation tool with quality checks, style guide enforcement, and automatic doc generation.
+- [Heraclitus](https://heraclitus.io/) — Turns merged pull requests and releases into announcement posts for X, LinkedIn and Bluesky in the project's own voice, held for approval. Runs as a GitHub App, GitHub Action, CLI or MCP server.
 
 ---
 
