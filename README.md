@@ -290,8 +290,8 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
-
 - [Tool-Calling & Abstention Bench](https://github.com/LaertesAI/tool-calling-abstention-bench) — Bilingual (EN/DE) 160-case benchmark and zero-dependency OpenAI-compatible eval runner for unseen strict tool calling, capability-gap abstention, and prompt-injection resistance. Open-source (Apache-2.0).
+
 ---
 
 ## Agent Infrastructure
@@ -325,8 +325,6 @@ Secure isolated environments for running AI coding agents with controlled access
 - [brood-box](https://github.com/stacklok/brood-box) — Run coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation and egress control.
 - [Orb](https://github.com/Th0rgal/orb) — Self-hosted platform (formerly Open Agent) for connecting subscriptions, API keys, and local hardware to orchestrate AI agent harnesses across machines, with isolated workspaces and desktop/Android clients.
 - [mirrord](https://github.com/metalbear-co/mirrord) — Per-agent isolation inside a shared Kubernetes cluster: traffic filters, DB branches, and Kafka queue splits via the mirrord Operator.
-
-- [laertes-redact-mcp](https://github.com/LaertesAI/laertes-redact-mcp) — 100% offline Rust MCP server & CLI for deterministic pre-LLM secret and PII redaction with an in-memory reversible session vault and single-call JSON job-file execution. Open-source (MIT).
 
 See [Awesome AI Sandboxes](https://github.com/jamesmurdza/awesome-ai-sandboxes).
 
