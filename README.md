@@ -226,6 +226,7 @@ Web utilities for quick code generation, language translation, and regex creatio
 
 Native apps for AI-powered coding, terminal enhancement, and agent orchestration:
 
+- [Align](https://github.com/kevinflynn0503/align) — Open-source macOS (`arm64`) workbench that runs Claude Code, Codex, OpenCode, and 8 other local coding CLIs in parallel Git worktrees organized by a plain-text `.work/nodes.yaml` tree, with a unified `Needs you` queue and candidate diff review before merge.
 - [Warp](https://www.warp.dev/) — AI-powered terminal with team knowledge sharing and command suggestions.
 - [Pieces](https://pieces.app/) — AI-powered snippet manager and context engine with desktop app and browser extension.
 - [Screenpipe](https://screenpipe.com) — Local-first desktop work memory that gives Claude Code, Codex, and other agents searchable screen and audio context.
