@@ -130,6 +130,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [Octomind](https://github.com/muvon/octomind) — Session-based AI development assistant with MCP support, 7 LLM providers, and extensible architecture. Features plan-first workflow, semantic code search, and persistent memory.
 - [agent-manager](https://github.com/danielfnfaria/agent-manager) — Lightweight, strictly read-only Rust TUI for watching live AI coding agent sessions and nested sub-agent trees across Claude Code, Antigravity CLI, and OpenCode. Auto-detects active sessions (`--auto`), renders model-colored hierarchies with animated pixel-art mascots and deduplicated token counts, and runs at ~0.2% CPU.
 - [Agent Tree](https://github.com/MikeGT4/agent-tree) - Terminal side pane for Claude Code that shows every sub-agent as a live tree with context use, tokens and cost per agent, lets you stop or redirect running agents, and can hand simple tasks to a local model (Ollama, LM Studio).
+- [Chinese LLM Coding Kit](https://github.com/liubinwork-ux/chinese-llm-coding-kit) — Zero-dependency MIT CLI (`npx chinese-llm-coding-kit`) that generates drop-in configs for Claude Code, Codex CLI, OpenCode, Oh My Pi, Cursor, and Cline across 16 Chinese LLMs (DeepSeek V4, Qwen4 Max, GLM-5.4, Kimi K3.1), estimates monthly Prompt Cache costs, and runs live streaming TTFT benchmarks.
 
 ---
 
