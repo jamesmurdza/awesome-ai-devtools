@@ -241,7 +241,7 @@ Native apps for AI-powered coding, terminal enhancement, and agent orchestration
 - [Cocobox](https://cocobox.io) — Desktop app for macOS and Linux that runs Claude Code, Codex, Copilot, Gemini, OpenCode and other ACP agents side by side, each on its own git worktree, with approvals, a database copy per agent, checkpoints and cross-review between providers. Free, closed source.
 - [OpenCode Mobile](https://github.com/Eslamasabry/opencode-mobile-next) — Independent, open-source (MIT) Android app that installs its own Ubuntu (proot) and runs coding agents such as OpenCode, Claude Code and Codex on the phone, or connects to agents on your computer. Streaming chat, tool approvals from a notification or widget, diff review, in-app dev-server preview and a built-in terminal.
 - [Orbtile](https://orbtile.com) - Status pad for Claude Code, Codex, ZCode, Antigravity, and Kimi Code on a Mac, Windows PC, iPhone, Android phone, Logitech MX Creative Keypad, or Elgato Stream Deck MK.2 (other Stream Deck models are experimental).
-- [AUTOMATER.ai](https://automater.ai) — Tray app that puts AI coding sessions from 41 tools in one searchable library, flags agents waiting on you, and tracks usage across 9 providers. Free, no account needed; optional paid PRO plan. Windows, macOS (Apple silicon), Linux.
+- [Automater Desktop](https://automater.ai/desktop/) — Desktop workspace for AI coding agents such as Claude Code and Codex, with AI chat, a searchable session library, terminals, a Chromium browser, notes and a task board. Free version; Desktop Pro is $25/month. Closed source. Windows, macOS (Apple silicon), Linux.
 
 ---
 
