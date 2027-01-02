@@ -314,6 +314,7 @@ Platforms for running multiple AI coding agents in parallel with workspace isola
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Shared MCP coordination rooms and local desktop hub for running Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and Hermes in parallel across repositories. Supports Streamable HTTP MCP, local stdio (`agentschat-mcp`), `@mention` and `/loop` wakeups, and read-only public room discovery before claim.
 - [PzzaCode](https://github.com/pzzaworks/pzza-code) — Open-source macOS app that runs Claude Code, Codex, Gemini CLI, OpenCode and 25 more coding agent CLIs in a grid of tmux-backed terminals, with git worktree tasks, Best of N races that land as a PR or merge, an approvals inbox, diff review and remote devices over SSH.
 - [Goodboy](https://goodboy-ai.dev/) — Open source (MIT) desktop app for macOS and Linux that runs Claude Code, Codex, Cursor, Gemini and local models side by side, one git worktree per agent. A Lead agent splits the goal into steps and picks a light or heavy model for each; nothing is pushed until you say so.
+- [nostos-router-sdk](https://github.com/LaertesAI/nostos-router-sdk) — Python and TypeScript SDK that puts a small local model (Nostos 0.6B via Ollama or llama-server) in front of cloud LLMs as a strict tool-call routing gate: validated CALL, explicit ABSTAIN, safe FALLBACK_CLOUD on invalid JSON or timeout. Zero runtime dependencies, MIT.
 
 ### Sandboxing & Isolation
 
@@ -346,6 +347,9 @@ Tools that manage and sync AI agent configurations, rules, and context across ed
 - [KubeStellar Console kc-agent](https://github.com/kubestellar/console) — MCP server that bridges AI coding agents (Claude Code, Copilot, Codex) to multi-cluster Kubernetes APIs. Enables natural language queries across clusters, workload placement, policy enforcement, and real-time observability.
 - [SwarmVault](https://github.com/swarmclawai/swarmvault) - Local-first RAG knowledge vault and MCP server. Compiles raw sources (books, notes, transcripts, exports, datasets, slide decks, files, URLs, code) into a durable markdown wiki with a knowledge graph and a hybrid SQLite FTS plus embeddings index. The bundled MCP server (`npx -y @swarmvaultai/cli mcp`) gives Claude Code, Codex, OpenCode, and any MCP client page search, page reads, source listing, query, ingest, compile, and lint tools.
 - [Harbor](https://github.com/gethrbr/harbor) - Local memory and guardrails shared by Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and OpenCode. Correct one agent and the others follow the same rule, block commands like `git push --force` in every agent, and find rule files that repeat or disagree.
+- [laertes-budget-mcp](https://github.com/LaertesAI/laertes-budget-mcp) — Rust MCP server and CLI that compresses long build, test and diff output to a hard byte budget while keeping error blocks with context. Stores the raw log for lazy paging. Zero dependencies, MIT.
+- [laertes-ast-map](https://github.com/LaertesAI/laertes-ast-map) — Rust MCP server and CLI that builds compact repo and symbol maps within a hard byte budget. Deterministic extraction for Rust, Python, TypeScript/JavaScript and Go. Zero dependencies, MIT.
+- [local-coding-agent-configs](https://github.com/LaertesAI/local-coding-agent-configs) — Ready hybrid configurations for running local models plus MCP servers in Continue, Cline, Roo Code, aider, Claude Desktop, Cursor and Penelope, with hardware profiles and a config validator. MIT.
 
 ### Usage Analytics & Cost Tracking
 
