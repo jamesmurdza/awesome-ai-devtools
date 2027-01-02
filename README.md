@@ -132,6 +132,7 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 - [Agent Tree](https://github.com/MikeGT4/agent-tree) - Terminal side pane for Claude Code that shows every sub-agent as a live tree with context use, tokens and cost per agent, lets you stop or redirect running agents, and can hand simple tasks to a local model (Ollama, LM Studio).
 
 ---
+- [ContextBudget](https://github.com/p-valentin/contextbudget) — Zero-dependency local CLI, stdio MCP server, and offline web app that estimates LLM costs across 12 models, redacts 14+ secret types, and skeleton-compresses code 60–80% before sending to AI coding agents.
 
 ## Web-Based Tools
 
