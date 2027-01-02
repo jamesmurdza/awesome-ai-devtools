@@ -288,6 +288,7 @@ Tools that generate unit/e2e tests and integrate AI into CI/CD pipelines:
 - [Recurse ML](https://recurse.ml) — Find bugs in AI-generated code.
 - [TestDriver](https://testdriver.ai) — Cross-platform, selectorless end-to-end QA testing framework.
 - [Keploy](https://keploy.io) - Open-source AI black box testing tool for APIs that automatically generates test cases and data mocks from real traffic - no coding required.
+- [prdmanager](https://github.com/centurionhq/prdmanager) — Agents made code cheap; knowing what to build, and why, is still hard. prdmanager keeps the chain from business case to commit, so agents build with the reason in front of them and teams see who is working on what.
 
 ---
 
