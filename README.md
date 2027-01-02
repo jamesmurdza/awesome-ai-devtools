@@ -346,6 +346,7 @@ Tools that manage and sync AI agent configurations, rules, and context across ed
 - [KubeStellar Console kc-agent](https://github.com/kubestellar/console) — MCP server that bridges AI coding agents (Claude Code, Copilot, Codex) to multi-cluster Kubernetes APIs. Enables natural language queries across clusters, workload placement, policy enforcement, and real-time observability.
 - [SwarmVault](https://github.com/swarmclawai/swarmvault) - Local-first RAG knowledge vault and MCP server. Compiles raw sources (books, notes, transcripts, exports, datasets, slide decks, files, URLs, code) into a durable markdown wiki with a knowledge graph and a hybrid SQLite FTS plus embeddings index. The bundled MCP server (`npx -y @swarmvaultai/cli mcp`) gives Claude Code, Codex, OpenCode, and any MCP client page search, page reads, source listing, query, ingest, compile, and lint tools.
 - [Harbor](https://github.com/gethrbr/harbor) - Local memory and guardrails shared by Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and OpenCode. Correct one agent and the others follow the same rule, block commands like `git push --force` in every agent, and find rule files that repeat or disagree.
+- [LogBrew](https://logbrew.co) - Hosted MCP server (`https://logbrew.co/mcp`, Apache-2.0) and MIT CLI (`logbrew-cli`) that give Claude Code, Codex, Cursor, Windsurf, Gemini CLI, OpenCode, and any AI coding agent direct access to production error tracking, logs, distributed traces, metrics, and product analytics.
 
 ### Usage Analytics & Cost Tracking
 
