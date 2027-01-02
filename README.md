@@ -115,6 +115,8 @@ Autonomous CLI agents that generate code, execute shell commands, and manage mul
 - [Ruvo Coder](https://github.com/nri99/ruvo#ruvo-coder) — Open-source terminal coding agent (`asc`) that runs on local llama.cpp models on your own GPU. Checks its own work after every edit, keeps a visible to-do list, shows exactly what a command will run before you approve it, and has server-enforced permission modes and `/rewind` checkpoints.
 - [Empryo](https://empryo.com/) - Coding agent for the terminal, desktop and CI. Maps the repository, edits code by symbol through AST and LSP, then runs the project's typecheck, lint and tests. Works with any model or a subscription you already pay for.
 
+- [superblood](https://github.com/yanstd888/superblood) — Pre-alpha open-source terminal coding-agent harness in Blood with quota-aware 429 fallback, Telegram supervision, scope-lock, and secret redaction.
+
 ### CLI Utilities
 
 Lightweight command-line tools for AI-assisted commits, shell translation, and workflow automation:
